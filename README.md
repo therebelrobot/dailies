@@ -45,7 +45,16 @@ Every day hides one horror film. Guess any film and each guess is scored by how 
 | Region | exact |
 | Decade | exact · 🟨 one decade away |
 
-Weighted score: Subgenre 30, Threat 25, Setting 20, Region 15, Decade 10. An exact hit is 100%; otherwise capped at 99. Guessing a *related* value — a slasher film when the answer is a giallo, a house when the answer is a cabin — lights the chip 🟨 rather than ⬛, so the game scores your sense of the genre rather than just right/wrong. Data: **260 curated films** in the generated `src/data/horrorGenres.ts`, from *The Cabinet of Dr. Caligari* (1920) to *The Monkey* (2025). The answer card links to Wikipedia and the Horror Film Wiki, so it doubles as a genre primer.
+Weighted score: Subgenre 30, Threat 25, Setting 20, Region 15, Decade 10. An exact hit is 100%; otherwise capped at 99. Guessing a *related* value — a slasher film when the answer is a giallo, a house when the answer is a cabin — lights the chip 🟨 rather than ⬛, so the game scores your sense of the genre rather than just right/wrong. Data: **499 curated films** in the generated `src/data/horrorGenres.ts`, from *The Cabinet of Dr. Caligari* (1920) to *The Blood Countess* (2026). Every film carries a hand-assigned subgenre, threat and setting, and links to Wikipedia and IMDb, so the game doubles as a genre primer.
+
+### How the pool is chosen
+
+The playable pool is deliberately built **one film per release month**, so the daily draw always lands somewhere sensible:
+
+- **Modern coverage (2000–2026)** was picked month by month from a Wikidata sweep of every horror and horror-comedy release, ranked by an **acclaim-first blend** — Rotten Tomatoes / Metacritic score (55%), Wikipedia notability (22%) and worldwide box office (18%). Box office alone would have flattened the list to wide releases and buried films like *The Witch* and *Talk to Me*; acclaim alone let in total obscurities. The blend keeps both.
+- **Pre-2000** is a hand-curated historical set (138 films), weighted toward the canon.
+- Months with no qualifying release were **dropped**, and months whose top pick was not actually horror (a crime thriller, a superhero film) were **pivoted to real horror**.
+- Every row is hand-written — subgenre, threat, setting and a one-line blurb — because those four fields decide how the game scores and cannot be inferred reliably from structured data.
 
 The playable pool is hand-curated; the wider **~9,400-film canon** it draws from comes from Wikidata (see [Horror-film data](#horror-film-data)).
 

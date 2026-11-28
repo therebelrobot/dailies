@@ -32,7 +32,7 @@ export const GAMES: GameUi[] = [
     path: "/genrescan",
     skin: "horror",
     kicker: "Pulp horror rag",
-    count: "260 films",
+    count: "499 films",
   },
 ];
 
