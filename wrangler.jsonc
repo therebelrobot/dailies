@@ -1,0 +1,6 @@
+// Cloudflare Pages config — deploy with: npm run deploy
+// (first time: npx wrangler pages project create dailies)
+{
+  "name": "dailies",
+  "pages_build_output_dir": "dist",
+}
