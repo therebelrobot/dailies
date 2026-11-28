@@ -62,7 +62,11 @@ The reusable submission desk in `src/submissions.ts` appears on the landing page
 - **Missing horror movies:** [dailies issue #1](https://github.com/therebelrobot/dailies/issues/1) — include an IMDb link.
 - **Missing Star Trek characters:** [dailies issue #2](https://github.com/therebelrobot/dailies/issues/2) — include a Memory Alpha link.
 
-The issues remain the source of truth; the site only provides the entry point.
+The issues remain the source of truth; the site provides the entry point and explains how the nightly digest works.
+
+At **00:05 UTC**, [`.github/workflows/submission-digest.yml`](.github/workflows/submission-digest.yml) collects comments created during the previous UTC day from both issues. If an issue received submissions, the workflow posts a dated digest back to that same issue, preserving each original comment and linking to its source. Bot comments and prior digest comments are excluded, and a hidden date marker makes reruns idempotent. Empty issues receive no digest.
+
+The workflow can also run manually with an explicit UTC date (`YYYY-MM-DD`) for replaying a missed night.
 
 ## Look and feel
 
@@ -103,6 +107,9 @@ src/
 scripts/
     build-horror-data.mts      pull the horror-film canon from Wikidata
     build-horror-taxonomy.mts  merge the curated taxonomy with the canon
+    submission-digest.mts      pure date/filter/format helpers for submission digests
+    submission-digest.test.mts executable checks for the digest logic
+    build-submission-digest.mts GitHub API collector + comment publisher
     horror-taxonomy.json       hand-curated films — edit this, then `npm run data`
     horror-taxonomy-extra.json further curated films (merged with the above)
 public/
@@ -120,6 +127,7 @@ Requires Node (26 or current LTS) and npm.
 npm install
 npm run dev        # Vite dev server with HMR
 npm run data       # refresh the horror-film canon + regenerate the Genre Scan data
+npm run test:submissions # test the nightly submission digest logic
 npm run build      # tsc typecheck, then vite build -> dist/
 npm run preview    # serve the production build locally
 ```

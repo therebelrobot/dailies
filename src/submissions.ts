@@ -63,8 +63,8 @@ export function renderSubmissionModule(kind: SubmissionKind = "both"): HTMLEleme
       "p",
       "",
       kind === "both"
-        ? "Spotted a title that belongs in the rotation? Send it to the right submission desk."
-        : "Spotted a title that belongs in the rotation? Send it to the submission desk.",
+        ? "Spotted a title that belongs in the rotation? Send it to the right submission desk. Each night, the day's suggestions are collected into a digest on the same issue."
+        : "Spotted a title that belongs in the rotation? Send it to the submission desk. Each night, the day's suggestions are collected into a digest on the same issue.",
     ),
   );
   section.appendChild(intro);
