@@ -6,12 +6,14 @@ export interface AcItem {
   value: string;
   label: string;
   hint?: string;
+  /** When set, the row shows a link (e.g. the Memory Alpha source for the hint). */
+  url?: string;
 }
 
 export function createAutocomplete(
   items: AcItem[],
   onPick: (value: string) => void,
-): { input: HTMLInputElement; root: HTMLElement } {
+): { input: HTMLInputElement; root: HTMLElement; setItems: (next: AcItem[]) => void } {
   const root = document.createElement("div");
   root.className = "autocomplete";
   const input = document.createElement("input");
@@ -37,8 +39,23 @@ export function createAutocomplete(
     matches.slice(0, 8).forEach((m, i) => {
       const row = document.createElement("div");
       row.className = "ac-row" + (i === active ? " active" : "");
-      row.innerHTML = `<span class="ac-label">${m.label}</span>` +
-        (m.hint ? `<span class="ac-hint">${m.hint}</span>` : "");
+      row.innerHTML = `<span class="ac-label">${m.label}</span>`;
+      const meta = document.createElement("span");
+      meta.className = "ac-meta";
+      if (m.hint) meta.innerHTML += `<span class="ac-hint">${m.hint}</span>`;
+      if (m.url) {
+        const link = document.createElement("a");
+        link.className = "ac-link";
+        link.href = m.url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.title = `Source for ${m.label} on Memory Alpha`;
+        link.textContent = "↗";
+        // Don't let the link's mousedown select the row as a guess.
+        link.addEventListener("mousedown", (ev) => ev.stopPropagation());
+        meta.appendChild(link);
+      }
+      if (meta.childNodes.length) row.appendChild(meta);
       row.addEventListener("mousedown", (ev) => {
         ev.preventDefault(); // keep input focus
         pick(m.value);
@@ -80,7 +97,13 @@ export function createAutocomplete(
       render();
     } else if (ev.key === "Enter") {
       ev.preventDefault();
-      const value = active >= 0 ? matches[active].value : exactMatch();
+      // Enter takes the highlighted row; otherwise an exact label match, or —
+      // when the query narrows to a single suggestion — that suggestion, so
+      // typing a name and hitting Enter just works.
+      const value =
+        active >= 0
+          ? matches[active].value
+          : exactMatch() ?? (matches.length === 1 ? matches[0].value : undefined);
       if (value) pick(value);
     } else if (ev.key === "Escape") {
       close();
@@ -92,5 +115,10 @@ export function createAutocomplete(
     return matches.find((m) => m.label.toLowerCase() === q)?.value;
   };
 
-  return { input, root };
+  /** Swap the item pool (e.g. when a practice round picks a new puzzle). */
+  const setItems = (next: AcItem[]) => {
+    items = next;
+  };
+
+  return { input, root, setItems };
 }

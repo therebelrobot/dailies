@@ -5,9 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "data": "node scripts/build-horror-data.mts && node scripts/build-horror-taxonomy.mts",
     "build": "tsc && vite build",
     "preview": "vite preview",
-    "deploy": "npm run build && wrangler pages deploy dist"
+    "deploy": "npm run build && wrangler pages deploy dist",
+    "login": "wrangler login"
   },
   "devDependencies": {
     "typescript": "^5.6.0",

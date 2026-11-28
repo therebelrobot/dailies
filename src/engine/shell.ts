@@ -1,4 +1,5 @@
 import { formatCountdown, msUntilNext, puzzleNumber } from "./daily";
+import { applyMode, loadMode, modeIcon, toggleMode } from "./mode";
 
 export function el<T extends HTMLElement = HTMLElement>(
   tag: string,
@@ -17,36 +18,64 @@ export interface HeaderOpts {
   label: string;
   emoji: string;
   theme: string;
-  onStats: () => void;
-  onHelp: () => void;
+  /** Omit to hide the statistics button (e.g. on the landing page). */
+  onStats?: () => void;
+  /** Omit to hide the how-to-play button. */
+  onHelp?: () => void;
 }
 
 export function renderHeader(o: HeaderOpts): HTMLElement {
+  document.documentElement.dataset.theme = o.theme;
+  applyMode(loadMode());
+
   const h = el("header", "site-header");
   h.innerHTML = `
-    <a class="header-home" href="${o.homeHref}" title="All dailies">${o.emoji}</a>
-    <div class="header-title">
-      <span class="header-label">${o.label}</span>
-      <span class="header-puzzle">Puzzle #${puzzleNumber()}</span>
-    </div>
+    <a class="brand" href="${o.homeHref}" title="All dailies">
+      <span class="brand-emoji">${o.emoji}</span>
+      <span class="brand-title">${o.label}</span>
+    </a>
+    <span class="run-no">No. ${puzzleNumber()}</span>
     <div class="header-actions">
-      <button class="icon-btn" data-action="help" title="How to play">?</button>
-      <button class="icon-btn" data-action="stats" title="Statistics">📊</button>
+      <button class="icon-btn" data-action="mode" title="Switch edition"></button>
+      ${o.onHelp ? `<button class="icon-btn" data-action="help" title="How to play">?</button>` : ""}
+      ${o.onStats ? `<button class="icon-btn" data-action="stats" title="Statistics">📊</button>` : ""}
     </div>`;
-  h.querySelector('[data-action="help"]')!.addEventListener("click", o.onHelp);
-  h.querySelector('[data-action="stats"]')!.addEventListener("click", o.onStats);
-  o.parent.dataset.theme = o.theme;
+
+  const modeBtn = h.querySelector<HTMLButtonElement>('[data-action="mode"]')!;
+  const paintMode = () => {
+    const m = loadMode();
+    modeBtn.textContent = modeIcon(m);
+    modeBtn.title = m === "night" ? "Day edition" : "Night edition";
+  };
+  paintMode();
+  modeBtn.addEventListener("click", () => {
+    toggleMode();
+    paintMode();
+  });
+
+  if (o.onHelp) h.querySelector('[data-action="help"]')!.addEventListener("click", o.onHelp);
+  if (o.onStats) h.querySelector('[data-action="stats"]')!.addEventListener("click", o.onStats);
   o.parent.appendChild(h);
   return h;
 }
 
-/** Live countdown to the next daily. Returns a stop function. */
+/**
+ * Live countdown to the next daily. Returns a stop function.
+ * Stops itself once the node leaves the DOM, so re-rendering the
+ * end card (e.g. daily → practice → daily) doesn't leak intervals.
+ */
 export function startCountdown(node: HTMLElement): () => void {
   const tick = () => {
     node.textContent = formatCountdown(msUntilNext());
   };
   tick();
-  const t = setInterval(tick, 1000);
+  const t = setInterval(() => {
+    if (!node.isConnected) {
+      clearInterval(t);
+      return;
+    }
+    tick();
+  }, 1000);
   return () => clearInterval(t);
 }
 

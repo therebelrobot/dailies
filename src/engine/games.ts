@@ -5,6 +5,12 @@ export interface GameUi {
   tagline: string;
   /** path under the site, e.g. "/exobiology" */
   path: string;
+  /** visual skin: "trek" (fanzine) or "horror" (rag) */
+  skin: "trek" | "horror";
+  /** the poster's standfirst kicker on the newsstand */
+  kicker: string;
+  /** catalogue line, e.g. "247 entities" */
+  count: string;
 }
 
 export const GAMES: GameUi[] = [
@@ -14,13 +20,19 @@ export const GAMES: GameUi[] = [
     emoji: "🖖",
     tagline: "A daily Star Trek lifeform scan. Guess any Trek entity and converge on today's specimen.",
     path: "/exobiology",
+    skin: "trek",
+    kicker: "Sci-fi fanzine",
+    count: "247 entities",
   },
   {
-    id: "whodies",
-    title: "Who Dies?",
-    emoji: "🔪",
-    tagline: "A daily horror scene. Five characters, one survivor. Guess who goes first.",
-    path: "/whodies",
+    id: "genrescan",
+    title: "Genre Scan",
+    emoji: "🎬",
+    tagline: "A daily horror-film scan. Guess any film and converge on today's pick across five genre traits.",
+    path: "/genrescan",
+    skin: "horror",
+    kicker: "Pulp horror rag",
+    count: "260 films",
   },
 ];
 

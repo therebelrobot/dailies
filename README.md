@@ -1,9 +1,9 @@
 # Dailies
 
-Two daily guessing games sharing one engine, one look, and one daily puzzle clock. Built as a static site and deployed to Cloudflare Pages.
+Two daily guessing games sharing one engine and one daily puzzle clock, each with its own look. Built as a static site and deployed to Cloudflare Pages.
 
 - **🖖 Exobiology** — a daily Star Trek lifeform scan. Guess any Trek entity and converge on today's specimen across five attributes.
-- **🔪 Who Dies?** — a daily horror scene. Five characters, one survivor. Guess who dies first.
+- **🎬 Genre Scan** — a daily horror-film scan. Guess any film and converge on today's pick across five genre traits.
 
 Both games reset at **midnight UTC**. Every visitor sees the same puzzle for the same calendar day, with no backend and no accounts.
 
@@ -12,7 +12,7 @@ Both games reset at **midnight UTC**. Every visitor sees the same puzzle for the
 There is no server picking a puzzle. The "today's answer" is derived deterministically from the current UTC day:
 
 - `src/engine/daily.ts` computes a `dayIndex` — whole days since an epoch of `2024-01-01 UTC`.
-- `pickFor(list, day, salt)` seeds a small PRNG (`mulberry32`, in `src/engine/rng.ts`) with the day and a per-game salt, then indexes into the game's data list. It also avoids repeating yesterday's pick, so short lists (like the 24 Who Dies scenes) still rotate.
+- `pickFor(list, day, salt)` seeds a small PRNG (`mulberry32`, in `src/engine/rng.ts`) with the day and a per-game salt, then indexes into the game's data list. It also avoids repeating yesterday's pick, so short lists still rotate.
 - `puzzleNumber()` is `dayIndex + 1`, shown in the header and on share cards.
 
 Because the seed is the dated index, the site can be fully static: the client computes the same answer everyone else does.
@@ -30,34 +30,73 @@ Scan the daily lifeform in **6 attempts**. Each guess is scored by attribute ove
 | Era | overlap ratio (shared ÷ union of series codes) |
 | Trait | exact |
 
-Weighted score: Species 35, Affiliation 25, Quadrant 15, Era up to 15, Trait 10. An exact hit is 100%; otherwise the score is capped at 99. Data: **48 Trek entities** in `src/data/exobiology.ts`.
+Weighted score: Species 35, Affiliation 25, Quadrant 15, Era up to 15, Trait 10. An exact hit is 100%; otherwise the score is capped at 99. Data: **247 Trek entities** in `src/data/exobiology.ts`, spanning every series (TOS, TAS, DIS, SNW, TNG, DS9, VOY, ENT, PIC, LD, PRO) and the films. The Kelvin timeline is not treated separately: those appearances carry the same `FILM` era as the 1979–2002 films, and a character has one entry regardless of timeline.
 
-### Who Dies?
-Five characters, one survivor, **6 guesses**. Each guess reveals that character's fate — `Dies 1st` through `Dies 4th`, or `🌿 Survives`. Naming the **first to die** wins. Wrong guesses narrow it down: the fifth character's fate is deduced from the other four. Data: **24 hand-written scenes** in `src/data/whodies.ts`, each with exactly five characters, an `order` of four victims, and an epilogue.
+Every entity carries a **Memory Alpha** link (see `memoryAlphaUrl`), surfaced on each guess, in the autocomplete hints, and on the end card — so the game doubles as a study tool for the canon behind each clue.
+
+### Genre Scan
+Every day hides one horror film. Guess any film and each guess is scored by how close its **genre DNA** is to the answer across five traits:
+
+| Trait | Match |
+| --- | --- |
+| Subgenre | exact · 🟨 a neighbour in the taxonomy |
+| Threat (antagonist) | exact · 🟨 a neighbour |
+| Setting | exact · 🟨 a neighbour |
+| Region | exact |
+| Decade | exact · 🟨 one decade away |
+
+Weighted score: Subgenre 30, Threat 25, Setting 20, Region 15, Decade 10. An exact hit is 100%; otherwise capped at 99. Guessing a *related* value — a slasher film when the answer is a giallo, a house when the answer is a cabin — lights the chip 🟨 rather than ⬛, so the game scores your sense of the genre rather than just right/wrong. Data: **260 curated films** in the generated `src/data/horrorGenres.ts`, from *The Cabinet of Dr. Caligari* (1920) to *The Monkey* (2025). The answer card links to Wikipedia and the Horror Film Wiki, so it doubles as a genre primer.
+
+The playable pool is hand-curated; the wider **~9,400-film canon** it draws from comes from Wikidata (see [Horror-film data](#horror-film-data)).
+
+## Practice mode
+
+Every game has a **🎲 Practice** tab beside **★ Today's Edition**. It deals a random specimen (or film) so you can keep playing — and keep learning — as long as you like, then chains straight into the next one from the end card.
+
+Practice rounds are held in memory only: they are **never written to `localStorage`** and never touch your streak or guess distribution. **★ Today's Edition** returns to the day's real puzzle, restoring its progress.
+
+## Look and feel
+
+The site is styled as a **newsstand zine** — a daily broadsheet the reader plays rather than a generic dark app. It lives entirely in CSS custom properties in `src/style.css`, so the whole look (and both editions) can be retuned in one place.
+
+- **Two editions.** `data-mode="day"` (default, cream paper) and `data-mode="night"` (dark newsprint). The choice is stored in `localStorage` under `dailies.mode` and applied to `<html>`; an inline script in `index.html` sets it before first paint so there is no flash. Toggle it with the 🌙/☀️ button in the running head.
+- **Two skins.** Each game carries a `skin` in `GAMES`: Exobiology is a warm sci-fi **fanzine** (tomato/gold), Genre Scan a **pulp horror rag** (blood red, grey newsprint stock, a typewriter voice for its standfirst). Accents are driven by `data-theme`.
+- **Mechanics as stamps.** Each guess is a row of rubber **stamps** — `● exact`, `◐ close`, `○ nothing`. State is carried by **colour, glyph and text together**, never colour alone. A six-hole **punch-card** tracks attempts and a **convergence** meter shows how close the best guess is.
+- **Typography** is self-hosted (no CDN): Anton (display), Fraunces (serif), Space Mono (mono), Special Elite (the horror rag's typewriter), under `public/fonts/`.
+- Motion is minimal and disabled under `prefers-reduced-motion`.
+
+The emoji share grid (`shareText()` in each game) is unchanged by the redesign.
 
 ## Project layout
 
 ```
 src/
   main.ts             entry point — routes on location.pathname
-  landing.ts          home page listing both games
-  style.css           all styling (CSS custom properties, per-game themes)
+  landing.ts          home page listing all games
+  style.css           all styling — the "Newsstand Zine" design system (see below)
   engine/
     daily.ts          day index, puzzle number, countdown, deterministic pick
     rng.ts            mulberry32 PRNG + FNV-style string hash
-    games.ts          the GAMES registry (id, title, emoji, tagline, path)
+    games.ts          the GAMES registry (id, title, emoji, tagline, path, skin)
     shell.ts          shared DOM helpers: el(), header, modals, toast, clipboard
+    mode.ts           day/night edition, persisted to localStorage
     state.ts          per-day guess state, persisted to localStorage
     stats.ts          per-game stats (played, wins, streak, best, distribution)
     autocomplete.ts   keyboard-navigable guess input
   games/
-    shared.ts         stats modal, help modal, end card — used by both games
+    shared.ts         stats modal, help modal, end card — used by the games
     exobiology.ts     Exobiology game logic
-    whodies.ts        Who Dies? game logic
+    genrescan.ts      Genre Scan game logic
   data/
     exobiology.ts     Trek entity database
-    whodies.ts        horror scene database
+    horrorGenres.ts   GENERATED curated horror-film taxonomy (game data)
+scripts/
+    build-horror-data.mts      pull the horror-film canon from Wikidata
+    build-horror-taxonomy.mts  merge the curated taxonomy with the canon
+    horror-taxonomy.json       hand-curated films — edit this, then `npm run data`
+    horror-taxonomy-extra.json further curated films (merged with the above)
 public/
+  horror-films.json   GENERATED horror-film canon, served statically
   _redirects          Cloudflare Pages SPA fallback (/* -> /index.html 200)
 ```
 
@@ -70,6 +109,7 @@ Requires Node (26 or current LTS) and npm.
 ```sh
 npm install
 npm run dev        # Vite dev server with HMR
+npm run data       # refresh the horror-film canon + regenerate the Genre Scan data
 npm run build      # tsc typecheck, then vite build -> dist/
 npm run preview    # serve the production build locally
 ```
@@ -78,17 +118,24 @@ The build runs `tsc` first, so type errors fail the build. `tsconfig.json` is st
 
 ## Deploying
 
-Static output in `dist/`, deployed to Cloudflare Pages via Wrangler (`wrangler.jsonc` sets `pages_build_output_dir: "dist"`):
+The site is a static build (`dist/`) published to **Cloudflare Pages** at **https://dailies.aster.hn**.
+
+**Automatic (the normal path).** Every push to `main` runs [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml): `npm ci` → `npm run build` (which runs `tsc`, so a type error blocks the deploy) → `wrangler pages deploy dist --branch=main`. Production is whatever `main` says; there is no manual step.
+
+The workflow needs two repository secrets (Settings → Secrets and variables → Actions):
+
+| Secret | Value |
+| --- | --- |
+| `CLOUDFLARE_API_TOKEN` | a Cloudflare API token with **Account → Cloudflare Pages → Edit** |
+| `CLOUDFLARE_ACCOUNT_ID` | `f589ff11e481ad03b9663e1b1c360c6f` |
+
+**Manual (fallback).** For a one-off deploy from a local checkout:
 
 ```sh
 npm run deploy     # npm run build && wrangler pages deploy dist
 ```
 
-First-time project creation:
-
-```sh
-npx wrangler pages project create dailies
-```
+The Pages project is `dailies` (subdomain `dailies-25k.pages.dev`), with `main` as its production branch. The custom domain `dailies.aster.hn` is attached to it and resolves via a DNS `CNAME dailies → dailies-25k.pages.dev` (proxied) in the `aster.hn` zone — managed from the Cloudflare dashboard, not the API token above.
 
 ## Adding a game
 
@@ -105,3 +152,13 @@ Stats and per-day progress are keyed by game id, so a new game gets its own isol
 
 - All state lives in `localStorage` (`dailies.stats`, `dailies.state.<gameId>.<day>`). There is no backend, tracking, or network call at runtime.
 - `shareText()` in each game produces the emoji result grid copied by the **Share result** button.
+
+## Horror-film data
+
+Genre Scan's canon is built **offline** and shipped as a static file, so the site makes no runtime network call.
+
+- `scripts/build-horror-data.mts` queries [Wikidata](https://www.wikidata.org) (CC0, no key) for every film tagged with *horror film* or any of its **subgenres** (plus a whitelist of horror genres that aren't subclasses — zombie film, slasher, monster, vampire, ghost, comedy horror, giallo, found footage, cannibal, splatter, body, folk) that also has an English Wikipedia article — title, year, director, country, and IMDb/Wikipedia links — and writes `public/horror-films.json`.
+- `scripts/build-horror-taxonomy.mts` merges the hand-curated `scripts/horror-taxonomy.json` + `horror-taxonomy-extra.json` (subgenre, threat, setting, blurb) with that canon, deriving region and decade from sourced data, and emits `src/data/horrorGenres.ts` (keyed by `Title (Year)` so remakes coexist). Unmatched rows are reported, never dropped silently.
+- `npm run data` runs both. Wikidata is queried in small bites (5-year bands for the spine, 300-film `VALUES` batches for enrichment) because a single fat query times out.
+
+The playable pool is deliberately curated — Wikidata's subgenre tagging is too uneven to score on directly — while the full canon is the seed for future games and a browsable lexicon.
