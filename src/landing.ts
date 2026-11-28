@@ -1,6 +1,7 @@
 import { GAMES } from "./engine/games";
 import { el, renderHeader, startCountdown } from "./engine/shell";
 import { loadStats } from "./engine/stats";
+import { renderSubmissionModule } from "./submissions";
 
 export function renderLanding(root: HTMLElement) {
   renderHeader({ parent: root, homeHref: "/", label: "Dailies", emoji: "🎲", theme: "neutral" });
@@ -45,6 +46,8 @@ export function renderLanding(root: HTMLElement) {
     rack.appendChild(card);
   }
   wrap.appendChild(rack);
+
+  wrap.appendChild(renderSubmissionModule());
 
   const howto = el("div", "howto");
   howto.appendChild(el("h3", "", "How a round reads"));

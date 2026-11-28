@@ -55,6 +55,15 @@ Every game has a **🎲 Practice** tab beside **★ Today's Edition**. It deals 
 
 Practice rounds are held in memory only: they are **never written to `localStorage`** and never touch your streak or guess distribution. **★ Today's Edition** returns to the day's real puzzle, restoring its progress.
 
+## Missing-title submissions
+
+The reusable submission desk in `src/submissions.ts` appears on the landing page and on each game page. It routes visitors to the GitHub issue that collects suggestions:
+
+- **Missing horror movies:** [dailies issue #1](https://github.com/therebelrobot/dailies/issues/1) — include an IMDb link.
+- **Missing Star Trek characters:** [dailies issue #2](https://github.com/therebelrobot/dailies/issues/2) — include a Memory Alpha link.
+
+The issues remain the source of truth; the site only provides the entry point.
+
 ## Look and feel
 
 The site is styled as a **newsstand zine** — a daily broadsheet the reader plays rather than a generic dark app. It lives entirely in CSS custom properties in `src/style.css`, so the whole look (and both editions) can be retuned in one place.
@@ -73,6 +82,7 @@ The emoji share grid (`shareText()` in each game) is unchanged by the redesign.
 src/
   main.ts             entry point — routes on location.pathname
   landing.ts          home page listing all games
+  submissions.ts      reusable movie / Star Trek submission desk
   style.css           all styling — the "Newsstand Zine" design system (see below)
   engine/
     daily.ts          day index, puzzle number, countdown, deterministic pick

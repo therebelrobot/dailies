@@ -5,6 +5,7 @@ import { loadStats, recordResult } from "../engine/stats";
 import { createAutocomplete, type AcItem } from "../engine/autocomplete";
 import { el, renderHeader, openModal, toast } from "../engine/shell";
 import { GAMES } from "../engine/games";
+import { renderSubmissionModule } from "../submissions";
 import { renderStatsModal, renderHelpModal, renderEndCard, stampChip, punchCard, converge, editionTabs, normalizeState, type StampState } from "./shared";
 
 const MAX_GUESSES = 6;
@@ -141,6 +142,7 @@ export function renderExobiology(root: HTMLElement) {
   wrap.appendChild(formline);
 
   wrap.appendChild(el("p", "hint", "Try Spock, Worf or Quark. Every name links to Memory Alpha."));
+  wrap.appendChild(renderSubmissionModule("character"));
 
   const endArea = el("div", "end-area");
   wrap.appendChild(endArea);

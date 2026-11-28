@@ -5,6 +5,7 @@ import { loadStats, recordResult, type GameStats } from "../engine/stats";
 import { createAutocomplete, type AcItem } from "../engine/autocomplete";
 import { el, renderHeader, openModal, toast } from "../engine/shell";
 import { GAMES } from "../engine/games";
+import { renderSubmissionModule } from "../submissions";
 import { renderStatsModal, renderHelpModal, renderEndCard, stampChip, punchCard, converge, editionTabs, normalizeState, sourceList, type SourceLink } from "./shared";
 
 const MAX_GUESSES = 6;
@@ -204,6 +205,7 @@ export function renderGenreScan(root: HTMLElement) {
   wrap.appendChild(formline);
 
   wrap.appendChild(el("p", "hint", "🟩 exact · 🟨 a neighbour in the taxonomy · ⬛ unrelated."));
+  wrap.appendChild(renderSubmissionModule("movie"));
 
   const endArea = el("div", "end-area");
   wrap.appendChild(endArea);
