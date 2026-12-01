@@ -79,7 +79,9 @@ function shareText(state: DayState, target: TrekEntity): string {
     `🛰 Exobiology No. ${puzzleNumber()}`,
     won ? `I got it in ${tries} ${tries === 1 ? "try" : "tries"}!` : "I was stumped by today's lifeform.",
   ];
-  for (const name of state.guesses) {
+  // A loss can run to ten rows; keep the grid compact and show only the last few.
+  const shown = won ? state.guesses : state.guesses.slice(-5);
+  for (const name of shown) {
     const g = ENTITIES.find((e) => e.name === name)!;
     if (g === target) {
       lines.push("🟩🟩🟩🟩🟩");

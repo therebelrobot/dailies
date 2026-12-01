@@ -142,7 +142,9 @@ function shareText(state: DayState, target: HorrorFilm): string {
     `🎬 Genre Scan No. ${puzzleNumber()}`,
     won ? `I got it in ${tries} ${tries === 1 ? "try" : "tries"}!` : "I was stumped by today's film.",
   ];
-  for (const key of state.guesses) {
+  // A loss can run to ten rows; keep the grid compact and show only the last few.
+  const shown = won ? state.guesses : state.guesses.slice(-5);
+  for (const key of shown) {
     const g = FILMS.find((f) => f.key === key)!;
     if (g === target) {
       lines.push("🟩🟩🟩🟩🟩");
