@@ -5,13 +5,13 @@ Two daily guessing games sharing one engine and one daily puzzle clock, each wit
 - **🖖 Exobiology** — a daily Star Trek lifeform scan. Guess any Trek entity and converge on today's specimen across five attributes.
 - **🎬 Genre Scan** — a daily horror-film scan. Guess any film and converge on today's pick across five genre traits.
 
-Both games reset at **midnight UTC**. Every visitor sees the same puzzle for the same calendar day, with no backend and no accounts.
+Both games reset at **midnight ET** (America/New_York, DST-aware). Every visitor sees the same puzzle for the same calendar day, with no backend and no accounts.
 
 ## How the daily puzzle works
 
-There is no server picking a puzzle. The "today's answer" is derived deterministically from the current UTC day:
+There is no server picking a puzzle. The "today's answer" is derived deterministically from the current calendar day in the daily timezone:
 
-- `src/engine/daily.ts` computes a `dayIndex` — whole days since an epoch of `2024-01-01 UTC`.
+- `src/engine/daily.ts` computes a `dayIndex` — whole days since an epoch of `2024-01-01` in the daily zone, using `Intl` to resolve the ET offset (including DST).
 - `pickFor(list, day, salt)` seeds a small PRNG (`mulberry32`, in `src/engine/rng.ts`) with the day and a per-game salt, then indexes into the game's data list. It also avoids repeating yesterday's pick, so short lists still rotate.
 - `puzzleNumber()` is `dayIndex + 1`, shown in the header and on share cards.
 
@@ -20,7 +20,7 @@ Because the seed is the dated index, the site can be fully static: the client co
 ## Games
 
 ### Exobiology
-Scan the daily lifeform in **6 attempts**. Each guess is scored by attribute overlap:
+Scan the daily lifeform in **10 attempts**. Each guess is scored by attribute overlap:
 
 | Attribute | Match |
 | --- | --- |
@@ -83,7 +83,7 @@ The site is styled as a **newsstand zine** — a daily broadsheet the reader pla
 
 - **Two editions.** `data-mode="day"` (default, cream paper) and `data-mode="night"` (dark newsprint). The choice is stored in `localStorage` under `dailies.mode` and applied to `<html>`; an inline script in `index.html` sets it before first paint so there is no flash. Toggle it with the 🌙/☀️ button in the running head.
 - **Two skins.** Each game carries a `skin` in `GAMES`: Exobiology is a warm sci-fi **fanzine** (tomato/gold), Genre Scan a **pulp horror rag** (blood red, grey newsprint stock, a typewriter voice for its standfirst). Accents are driven by `data-theme`.
-- **Mechanics as stamps.** Each guess is a row of rubber **stamps** — `● exact`, `◐ close`, `○ nothing`. State is carried by **colour, glyph and text together**, never colour alone. A six-hole **punch-card** tracks attempts and a **convergence** meter shows how close the best guess is.
+- **Mechanics as stamps.** Each guess is a row of rubber **stamps** — `● exact`, `◐ close`, `○ nothing`. State is carried by **colour, glyph and text together**, never colour alone. A ten-hole **punch-card** tracks attempts and a **convergence** meter shows how close the best guess is.
 - **Typography** is self-hosted (no CDN): Anton (display), Fraunces (serif), Space Mono (mono), Special Elite (the horror rag's typewriter), under `public/fonts/`.
 - Motion is minimal and disabled under `prefers-reduced-motion`.
 

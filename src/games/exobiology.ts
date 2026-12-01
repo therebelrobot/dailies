@@ -8,7 +8,7 @@ import { GAMES } from "../engine/games";
 import { renderSubmissionModule } from "../submissions";
 import { renderStatsModal, renderHelpModal, renderEndCard, stampChip, punchCard, converge, editionTabs, normalizeState, type StampState } from "./shared";
 
-const MAX_GUESSES = 6;
+const MAX_GUESSES = 10;
 const game = GAMES.find((g) => g.id === "exobiology")!;
 
 const validEntity = (name: string) => ENTITIES.some((e) => e.name === name);
@@ -121,7 +121,7 @@ export function renderExobiology(root: HTMLElement) {
   const tabs = editionTabs({ onDaily: () => setMode("daily"), onPractice: () => setMode("practice") });
   wrap.appendChild(tabs.root);
 
-  const standfirst = el("p", "standfirst", "Scan the daily lifeform in <b>six attempts</b>. Every guess is stamped across five traits — species, affiliation, quadrant, era, trait.");
+  const standfirst = el("p", "standfirst", "Scan the daily lifeform in <b>ten attempts</b>. Every guess is stamped across five traits — species, affiliation, quadrant, era, trait.");
   wrap.appendChild(standfirst);
 
   const punch = punchCard(MAX_GUESSES);
@@ -196,7 +196,7 @@ export function renderExobiology(root: HTMLElement) {
       tabs.set(mode);
       target = dailyTarget;
       state = normalizeState(loadState(game.id, day), validEntity);
-      standfirst.innerHTML = "Scan the daily lifeform in <b>six attempts</b>. Every guess is stamped across five traits — species, affiliation, quadrant, era, trait.";
+      standfirst.innerHTML = "Scan the daily lifeform in <b>ten attempts</b>. Every guess is stamped across five traits — species, affiliation, quadrant, era, trait.";
       resetBoard();
       renderHistory();
       if (finished()) showEnd();

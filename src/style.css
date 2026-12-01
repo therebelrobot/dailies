@@ -179,7 +179,7 @@ a { color: inherit; }
 }
 .stampchip .g { font-size: 9px; opacity: .7; }
 .stampchip b { font-weight: 700; opacity: .62; margin-right: 3px; }
-.stampchip[data-s="hit"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.stampchip[data-s="hit"] { background: var(--hit); border-color: var(--hit); color: var(--field); }
 .stampchip[data-s="hit"] b { opacity: .85; }
 .stampchip[data-s="partial"] { background: var(--accent-2); border-color: var(--ink); color: var(--ink); }
 .stampchip[data-s="miss"] { opacity: .42; text-decoration: line-through; }
@@ -217,7 +217,7 @@ a { color: inherit; }
 .cands a:hover { color: var(--accent); border-bottom-color: var(--accent); }
 .cands .src-sep { color: var(--faint); }
 .gscore { font-family: var(--mono); font-weight: 700; font-size: 13px; background: var(--ink); color: var(--paper); padding: 2px 9px; border-radius: 2px; }
-.gscore.top { background: var(--accent); color: #fff; }
+.gscore.top { background: var(--hit); color: var(--field); }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 
 /* ---------- game: input ---------- */

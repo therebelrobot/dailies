@@ -19,7 +19,7 @@ export function renderLanding(root: HTMLElement) {
     el("div", "masthead", `
       <div class="strap"><span>Two games · one page a day</span><span>${date}</span><span>Free · no account</span></div>
       <h1>the <em>dailies</em></h1>
-      <div class="deck">A daily guessing gazette. One puzzle each, set at midnight UTC, the same for everyone.</div>
+      <div class="deck">A daily guessing gazette. One puzzle each, set at midnight ET, the same for everyone.</div>
     `),
   );
 
@@ -38,7 +38,7 @@ export function renderLanding(root: HTMLElement) {
       <span class="kick">${g.kicker}</span>
       <h2>${g.title}</h2>
       <span class="d">${g.tagline}</span>
-      <span class="meta">${g.count} · 6 attempts · ${streak}</span>
+      <span class="meta">${g.count} · 10 attempts · ${streak}</span>
       <span class="cta">Read today's edition →</span>
     `);
     card.dataset.skin = g.skin;
@@ -55,7 +55,7 @@ export function renderLanding(root: HTMLElement) {
     el("div", "steps", `
       <div class="step"><div class="n">1</div><p><b>Guess anything.</b> Type any name from the world — the daily answer hides among hundreds.</p></div>
       <div class="step"><div class="n">2</div><p><b>Get stamped.</b> Each guess is judged on five traits: exact, close, or nothing.</p></div>
-      <div class="step"><div class="n">3</div><p><b>Converge.</b> Narrow it down and name it in six attempts. The legend:</p></div>
+      <div class="step"><div class="n">3</div><p><b>Converge.</b> Narrow it down and name it in ten attempts. The legend:</p></div>
     `),
   );
   howto.appendChild(
@@ -67,7 +67,7 @@ export function renderLanding(root: HTMLElement) {
   );
   wrap.appendChild(howto);
 
-  const colophon = el("p", "colophon", `Set at midnight UTC · resets in <b class="countdown"></b> · no tracking, no accounts`);
+  const colophon = el("p", "colophon", `Set at midnight ET · resets in <b class="countdown"></b> · no tracking, no accounts`);
   wrap.appendChild(colophon);
   startCountdown(colophon.querySelector<HTMLElement>(".countdown")!);
 

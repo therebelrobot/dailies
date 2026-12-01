@@ -133,7 +133,7 @@ export function renderHelpModal(gameId: string): HTMLElement {
   const body = el("div", "help-body");
   if (gameId === "exobiology") {
     body.innerHTML = `
-      <p>Scan the daily lifeform in <b>six attempts</b>. After each guess you get stamped on five attributes:</p>
+      <p>Scan the daily lifeform in <b>ten attempts</b>. After each guess you get stamped on five attributes:</p>
       <ul>
         <li><b>Species</b> — the biology</li>
         <li><b>Affiliation</b> — who they answer to</li>

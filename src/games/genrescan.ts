@@ -8,7 +8,7 @@ import { GAMES } from "../engine/games";
 import { renderSubmissionModule } from "../submissions";
 import { renderStatsModal, renderHelpModal, renderEndCard, stampChip, punchCard, converge, editionTabs, normalizeState, sourceList, type SourceLink } from "./shared";
 
-const MAX_GUESSES = 6;
+const MAX_GUESSES = 10;
 const game = GAMES.find((g) => g.id === "genrescan")!;
 
 const validFilm = (key: string) => FILMS.some((f) => f.key === key);
