@@ -73,7 +73,12 @@ function guessRow(guess: TrekEntity, s: ScanResult): { row: HTMLElement; scoreEl
 }
 
 function shareText(state: DayState, target: TrekEntity): string {
-  const lines = [`🛰 Exobiology #${puzzleNumber()} ${state.result === "win" ? state.guesses.length : "X"}/${MAX_GUESSES}`];
+  const won = state.result === "win";
+  const tries = state.guesses.length;
+  const lines = [
+    `🛰 Exobiology No. ${puzzleNumber()}`,
+    won ? `I got it in ${tries} ${tries === 1 ? "try" : "tries"}!` : "I was stumped by today's lifeform.",
+  ];
   for (const name of state.guesses) {
     const g = ENTITIES.find((e) => e.name === name)!;
     if (g === target) {
@@ -84,6 +89,7 @@ function shareText(state: DayState, target: TrekEntity): string {
     const era = s.eraRatio >= 0.6 ? "🟩" : s.eraRatio > 0 ? "🟨" : "⬛";
     lines.push(`${s.species ? "🟩" : "⬛"}${s.aff ? "🟩" : "⬛"}${s.quad ? "🟩" : "⬛"}${era}${s.trait ? "🟩" : "⬛"}`);
   }
+  lines.push("", `Play today's puzzle: ${window.location.origin}${game.path}`);
   return lines.join("\n");
 }
 
@@ -135,7 +141,7 @@ export function renderExobiology(root: HTMLElement) {
   const ac = createAutocomplete(AC_ITEMS, (value) => submitGuess(value));
   const formline = el("div", "formline");
   formline.appendChild(ac.root);
-  const stampBtn = el<HTMLButtonElement>("button", "stampbtn", "Stamp it");
+  const stampBtn = el<HTMLButtonElement>("button", "stampbtn", "Submit");
   stampBtn.type = "button";
   stampBtn.addEventListener("click", () => submitGuess(ac.input.value));
   formline.appendChild(stampBtn);

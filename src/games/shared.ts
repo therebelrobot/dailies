@@ -224,7 +224,7 @@ export function renderEndCard(o: EndCardOpts): HTMLElement {
   const actions = el("div", "actions");
   const share = o.share;
   if (share) {
-    const shareBtn = el<HTMLButtonElement>("button", "btn-stamp", "Tear out & share");
+    const shareBtn = el<HTMLButtonElement>("button", "btn-stamp", "Share");
     shareBtn.type = "button";
     shareBtn.addEventListener("click", async () => {
       await copyToClipboard(share());
@@ -243,7 +243,7 @@ export function renderEndCard(o: EndCardOpts): HTMLElement {
   if (share) {
     const tear = el("div", "tear");
     tear.appendChild(el("span", "share", share()));
-    tear.appendChild(el("small", "", "— cut here —<br>copies the grid"));
+    tear.appendChild(el("small", "", "— cut here —<br>copies the result"));
     card.appendChild(tear);
   }
 

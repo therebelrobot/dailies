@@ -136,7 +136,12 @@ function guessRow(guess: HorrorFilm, s: Scan): { row: HTMLElement; scoreEl: HTML
 }
 
 function shareText(state: DayState, target: HorrorFilm): string {
-  const lines = [`🎬 Genre Scan #${puzzleNumber()} ${state.result === "win" ? state.guesses.length : "X"}/${MAX_GUESSES}`];
+  const won = state.result === "win";
+  const tries = state.guesses.length;
+  const lines = [
+    `🎬 Genre Scan No. ${puzzleNumber()}`,
+    won ? `I got it in ${tries} ${tries === 1 ? "try" : "tries"}!` : "I was stumped by today's film.",
+  ];
   for (const key of state.guesses) {
     const g = FILMS.find((f) => f.key === key)!;
     if (g === target) {
@@ -146,6 +151,7 @@ function shareText(state: DayState, target: HorrorFilm): string {
     const s = scan(g, target);
     lines.push(CHIP_EMOJI[s.subgenre] + CHIP_EMOJI[s.antagonist] + CHIP_EMOJI[s.setting] + CHIP_EMOJI[s.region] + CHIP_EMOJI[s.decade]);
   }
+  lines.push("", `Play today's puzzle: ${window.location.origin}${game.path}`);
   return lines.join("\n");
 }
 
@@ -198,7 +204,7 @@ export function renderGenreScan(root: HTMLElement) {
   const ac = createAutocomplete(AC_ITEMS, (value) => submitGuess(value));
   const formline = el("div", "formline");
   formline.appendChild(ac.root);
-  const stampBtn = el<HTMLButtonElement>("button", "stampbtn", "Stamp it");
+  const stampBtn = el<HTMLButtonElement>("button", "stampbtn", "Submit");
   stampBtn.type = "button";
   stampBtn.addEventListener("click", () => submitGuess(ac.input.value));
   formline.appendChild(stampBtn);
