@@ -28,6 +28,10 @@ interface Film {
   genres: string[];
   imdb?: string;
   wiki?: string;
+  /** Countries where the film was shot, from Wikidata P915 -> P17. */
+  locations?: string[];
+  /** Set once queried, so films with no P915 data are not retried every build. */
+  locationsChecked?: true;
 }
 
 interface Binding {
@@ -65,6 +69,75 @@ const EXTRA_IDS = [
   "Q63969255", // Last Night in Soho (2021)
   "Q739046", // Les Diaboliques (1955)
   "Q106554940", // Watcher (2022)
+  "Q108739709", // Dark Harvest (2023) — reported in issue #1
+  "Q68929998", // Dark Encounter (2019) — reported in issue #1
+];
+
+/**
+ * Films in the submitted list that are not tagged "horror film" on
+ * Wikidata (mostly the suspense shelf). Resolved by IMDb id from
+ * submitted-films.json; pull them into the canon so the game can link to a source.
+ */
+const SUBMITTED_IDS = [
+  "Q101245021", // Scream, Queen! My Nightmare on Elm Street (2019)
+  "Q105429797", // Parallel (2018)
+  "Q106448377", // Black Friday (2021)
+  "Q1070275", // Fear (1996)
+  "Q107121497", // In Search of Darkness: Part II (2020)
+  "Q111547282", // Await Further Instructions (2018)
+  "Q111670916", // Leave the World Behind (2023)
+  "Q113135527", // Saltburn (2023)
+  "Q113488690", // Love Lies Bleeding (2024)
+  "Q115806052", // The Deliverance (2024)
+  "Q116178605", // Self Reliance (2024)
+  "Q116250318", // Femme (2023)
+  "Q116257424", // Woman of the Hour (2024)
+  "Q116258185", // M3GAN 2.0 (2025)
+  "Q118187439", // Megaboa (2021)
+  "Q120735817", // Mother Mary (2026)
+  "Q1212768", // The Stepford Wives (2004)
+  "Q123286192", // Horror in the High Desert 2: Minerva (2023)
+  "Q123583363", // The Jester (2023)
+  "Q123690382", // Presence (2025)
+  "Q123861757", // Babygirl (2024)
+  "Q124352605", // Honey Don't! (2025)
+  "Q124416533", // No Way Up (2024)
+  "Q125371155", // Another Simple Favor (2025)
+  "Q125933907", // Companion (2025)
+  "Q128193561", // In Search of Darkness: Part III (2022)
+  "Q130396953", // A Creature Was Stirring (2023)
+  "Q130899508", // Curse of the Blair Witch (1999)
+  "Q131290710", // Over Your Dead Body (2026)
+  "Q131549006", // Anaconda (2025)
+  "Q131675170", // Bloody Axe Wound (2024)
+  "Q131985708", // Touch Me (2026)
+  "Q132171521", // Frogman (2024)
+  "Q132202346", // Horror in the High Desert 3: Firewatch (2024)
+  "Q133273688", // Primetime (2026)
+  "Q134629103", // Kill (2024)
+  "Q141475418", // Monkey’s Magic Merry Go Round (2026)
+  "Q14920425", // Gone Girl (2014)
+  "Q1740909", // Fire in the Sky (1993)
+  "Q190050", // Fight Club (1999)
+  "Q19824747", // Krisha (2016)
+  "Q20444585", // The Handmaiden (2016)
+  "Q26964660", // The Phoenix Incident (2015)
+  "Q28114659", // Thoroughbreds (2018)
+  "Q34414", // Rear Window (1954)
+  "Q466884", // The Net (1995)
+  "Q487271", // Stoker (2013)
+  "Q550529", // Strange Days (1995)
+  "Q58815120", // Beyond the Sky (2018)
+  "Q60637469", // In Search of Darkness (2019)
+  "Q60738091", // Spontaneous (2020)
+  "Q62595383", // Promising Young Woman (2020)
+  "Q64027971", // Escape Room: Tournament of Champions (2021)
+  "Q64577333", // Sea Fever (2020)
+  "Q66828798", // Synchronic (2020)
+  "Q74191011", // The Craft: Legacy (2020)
+  "Q7766622", // The Stone Tape (1972)
+  "Q83726487", // Tremors: Shrieker Island (2020)
+  "Q864930", // Bound (1996)
 ];
 
 /**
@@ -96,6 +169,32 @@ for (let y = 1920; y <= 2030; y += 5) BANDS.push([y, y + 4]);
 
 const QID = /^Q\d+$/;
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+/**
+ * Only country-level labels are kept for the game's Locations chip. P915 can
+ * point at cities and studios; P17 gives their country, and a P915 value that
+ * is itself a country falls through the COALESCE below.
+ */
+const COUNTRIES = new Set([
+  "United States", "United States of America", "United Kingdom", "England", "Scotland",
+  "Ireland", "Canada", "Mexico", "Brazil", "Argentina", "Chile", "Colombia",
+  "France", "Germany", "West Germany", "Weimar Republic", "Spain", "Italy", "Portugal",
+  "Belgium", "Netherlands", "Luxembourg", "Switzerland", "Austria", "Poland",
+  "Czech Republic", "Czechia", "Czechoslovakia", "Slovakia", "Hungary", "Romania",
+  "Bulgaria", "Croatia", "Serbia", "Slovenia", "Greece", "Turkey", "Sweden", "Norway",
+  "Denmark", "Finland", "Iceland", "Russia", "Ukraine", "Belarus", "Estonia", "Latvia",
+  "Lithuania", "Japan", "South Korea", "Korea", "North Korea", "China", "Taiwan",
+  "Hong Kong", "Thailand", "Vietnam", "Indonesia", "Philippines", "Malaysia", "Singapore",
+  "India", "Pakistan", "Bangladesh", "Australia", "New Zealand", "South Africa",
+  "Egypt", "Morocco", "Tunisia", "Israel", "Jordan", "Lebanon", "Iran", "Iraq",
+  "United Arab Emirates", "Qatar", "Saudi Arabia", "Nigeria", "Kenya", "Ghana",
+  "Cuba", "Dominican Republic", "Puerto Rico", "Jamaica", "Greenland", "Isle of Man",
+]);
+
+const canonCountry = (label: string): string | undefined => {
+  if (!COUNTRIES.has(label)) return undefined;
+  return label === "United States of America" ? "United States" : label;
+};
 
 function spineQuery(from: number, to: number, genres: string[]): string {
   // The label is optional on purpose: some notable films (The Shining, The
@@ -173,6 +272,73 @@ async function sparql(query: string, attempt = 1): Promise<Row[]> {
     throw err;
   } finally {
     clearTimeout(timer);
+  }
+}
+
+/** POST variant: VALUES lists over 300 films make the GET URL too long. */
+async function sparqlPost(query: string, attempt = 1): Promise<Row[]> {
+  try {
+    const res = await fetch(ENDPOINT, {
+      method: "POST",
+      headers: {
+        Accept: "application/sparql-results+json",
+        "Content-Type": "application/x-www-form-urlencoded",
+        "User-Agent": USER_AGENT,
+      },
+      body: new URLSearchParams({ format: "json", query }).toString(),
+      signal: AbortSignal.timeout(50_000),
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = (await res.json()) as { results: { bindings: Row[] } };
+    return data.results.bindings;
+  } catch (err) {
+    if (attempt < 4) {
+      const wait = attempt * 2500;
+      console.warn(`    ${String(err)} — retry ${attempt + 1}/4 in ${wait}ms`);
+      await sleep(wait);
+      return sparqlPost(query, attempt + 1);
+    }
+    throw err;
+  }
+}
+
+/** Filming countries for a batch of films, from P915 (location) -> P17 (country). */
+function locationsQuery(ids: string[]): string {
+  const values = ids.map((q) => `wd:${q}`).join(" ");
+  return `SELECT ?film ?placeLabel WHERE {
+  VALUES ?film { ${values} }
+  ?film wdt:P915 ?location.
+  OPTIONAL { ?location wdt:P17 ?country. }
+  BIND(COALESCE(?country, ?location) AS ?place)
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}`;
+}
+
+async function fetchLocations(films: Film[]): Promise<void> {
+  const todo = films.filter((f) => !f.locationsChecked);
+  for (const f of todo) f.locationsChecked = true;
+  console.log(`Phase 3/3 — filming countries for ${todo.length} films`);
+  const byId = new Map(films.map((f) => [f.id, f]));
+  const ids = todo.map((f) => f.id);
+  for (let i = 0; i < ids.length; i += 300) {
+    const batch = ids.slice(i, i + 300);
+    process.stdout.write(`  ${i + batch.length}/${ids.length} … `);
+    try {
+      const rows = await sparqlPost(locationsQuery(batch));
+      for (const row of rows) {
+        const id = row.film ? qidOf(row.film.value) : undefined;
+        const film = id ? byId.get(id) : undefined;
+        const country = row.placeLabel ? canonCountry(row.placeLabel.value) : undefined;
+        if (!film || !country) continue;
+        (film.locations ??= []).push(country);
+        film.locations = [...new Set(film.locations)].sort();
+      }
+      console.log("ok");
+    } catch (err) {
+      console.log("skipped");
+      console.warn(`    ${String(err)}`);
+    }
+    await sleep(300);
   }
 }
 
@@ -283,7 +449,7 @@ async function loadFilms(refresh: boolean): Promise<Film[]> {
 /** Ensure the extra (subgenre-only) films are present, fetching any that are missing. */
 async function ensureExtras(films: Film[]): Promise<Film[]> {
   const have = new Set(films.map((f) => f.id));
-  const missing = EXTRA_IDS.filter((id) => !have.has(id));
+  const missing = [...EXTRA_IDS, ...SUBMITTED_IDS].filter((id) => !have.has(id));
   if (!missing.length) return films;
   console.log(`Adding ${missing.length} extra film(s) not tagged "horror film": ${missing.join(", ")}`);
   const extras = buildSpine(await sparql(byIdsQuery(missing)));
@@ -317,6 +483,7 @@ const refresh = process.argv.includes("--refresh");
 console.log(refresh ? "Refreshing horror-film canon from Wikidata…" : "Building horror-film canon…");
 let films = await loadFilms(refresh);
 films = await ensureExtras(films);
+await fetchLocations(films);
 films.sort((a, b) => a.year - b.year || a.title.localeCompare(b.title));
 const payload = {
   source: "Wikidata (https://www.wikidata.org)",

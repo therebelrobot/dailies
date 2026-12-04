@@ -1035,6 +1035,15 @@
     "blurb": "Richard Stanley finally films Lovecraft: a meteor poisons a family farm with impossible colour."
   },
   {
+    "title": "Dark Encounter",
+    "year": 2019,
+    "subgenre": "cosmic",
+    "antagonist": "unknown",
+    "setting": "rural",
+    "id": "Q68929998",
+    "blurb": "A missing child in rural Northumberland, and an alien visitation remembered in fragments."
+  },
+  {
     "title": "His House",
     "year": 2020,
     "subgenre": "haunting",
@@ -1203,6 +1212,15 @@
     "antagonist": "creature",
     "setting": "house",
     "blurb": "An almost wordless home invasion by aliens, carried entirely by Kaitlyn Dever's face."
+  },
+  {
+    "title": "Dark Harvest",
+    "year": 2023,
+    "subgenre": "creature",
+    "antagonist": "creature",
+    "setting": "small-town",
+    "id": "Q108739709",
+    "blurb": "Halloween in a small Michigan town: the October Boy climbs out of his scarecrow and harvests the local teens."
   },
   {
     "title": "Stopmotion",

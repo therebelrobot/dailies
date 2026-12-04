@@ -175,7 +175,7 @@ a { color: inherit; }
   display: inline-flex; align-items: center; gap: 5px;
   font-family: var(--mono); font-size: 10.5px; font-weight: 700; letter-spacing: .4px; text-transform: uppercase;
   border: 1.5px solid var(--ink); border-radius: 2px; background: var(--field); color: var(--ink);
-  padding: 3px 7px; white-space: nowrap;
+  padding: 3px 7px; white-space: normal; overflow-wrap: anywhere;
 }
 .stampchip .g { font-size: 9px; opacity: .7; }
 .stampchip b { font-weight: 700; opacity: .62; margin-right: 3px; }

@@ -19,9 +19,18 @@ interface Scan {
   subgenre: Chip;
   antagonist: Chip;
   setting: Chip;
-  region: Chip;
+  locations: Chip;
   decade: Chip;
   score: number;
+}
+
+/** Green only when the two filming-country lists are identical; yellow on any
+ * shared country; black otherwise. A film with no known locations never hits. */
+function locationChip(guess: string[], target: string[]): Chip {
+  if (!guess.length || !target.length) return "miss";
+  const a = [...guess].sort().join("|");
+  const b = [...target].sort().join("|");
+  return chipState(a === b, guess.some((loc) => target.includes(loc)));
 }
 
 /**
@@ -63,12 +72,12 @@ export function scan(guess: HorrorFilm, target: HorrorFilm): Scan {
   const subgenre = chipState(guess.subgenre === target.subgenre, related(SUBGENRE_GROUPS, guess.subgenre, target.subgenre));
   const antagonist = chipState(guess.antagonist === target.antagonist, related(ANTAGONIST_GROUPS, guess.antagonist, target.antagonist));
   const setting = chipState(guess.setting === target.setting, related(SETTING_GROUPS, guess.setting, target.setting));
-  const region = chipState(guess.region === target.region, false);
+  const locations = locationChip(guess.locations, target.locations);
   const decade = chipState(guess.decade === target.decade, Math.abs(guess.decade - target.decade) === 10);
   const pts = (c: Chip, w: number) => (c === "hit" ? w : c === "partial" ? w / 2 : 0);
-  const raw = pts(subgenre, 30) + pts(antagonist, 25) + pts(setting, 20) + pts(region, 15) + pts(decade, 10);
+  const raw = pts(subgenre, 30) + pts(antagonist, 25) + pts(setting, 20) + pts(locations, 15) + pts(decade, 10);
   const score = guess === target ? 100 : Math.min(Math.round(raw), 99);
-  return { subgenre, antagonist, setting, region, decade, score };
+  return { subgenre, antagonist, setting, locations, decade, score };
 }
 
 const CHIP_EMOJI: Record<Chip, string> = { hit: "🟩", partial: "🟨", miss: "⬛" };
@@ -129,7 +138,7 @@ function guessRow(guess: HorrorFilm, s: Scan): { row: HTMLElement; scoreEl: HTML
   chips.appendChild(stampChip("Subgenre", guess.subgenre, s.subgenre));
   chips.appendChild(stampChip("Threat", guess.antagonist, s.antagonist));
   chips.appendChild(stampChip("Setting", guess.setting, s.setting));
-  chips.appendChild(stampChip("Region", guess.region, s.region));
+  chips.appendChild(stampChip("Locations", guess.locations.join(", ") || "Unknown", s.locations));
   chips.appendChild(stampChip("Decade", `${guess.decade}s`, s.decade));
   row.appendChild(chips);
   return { row, scoreEl };
@@ -151,7 +160,7 @@ function shareText(state: DayState, target: HorrorFilm): string {
       continue;
     }
     const s = scan(g, target);
-    lines.push(CHIP_EMOJI[s.subgenre] + CHIP_EMOJI[s.antagonist] + CHIP_EMOJI[s.setting] + CHIP_EMOJI[s.region] + CHIP_EMOJI[s.decade]);
+    lines.push(CHIP_EMOJI[s.subgenre] + CHIP_EMOJI[s.antagonist] + CHIP_EMOJI[s.setting] + CHIP_EMOJI[s.locations] + CHIP_EMOJI[s.decade]);
   }
   lines.push("", `Play today's puzzle: ${window.location.origin}${game.path}`);
   return lines.join("\n");
@@ -191,7 +200,7 @@ export function renderGenreScan(root: HTMLElement) {
   const tabs = editionTabs({ onDaily: () => setMode("daily"), onPractice: () => setMode("practice") });
   wrap.appendChild(tabs.root);
 
-  const DAILY_COPY = "One horror film hides in today's rag. Guess any film — the page scores its <b>genre DNA</b> across subgenre, threat, setting, region and decade.";
+  const DAILY_COPY = "One horror film hides in today's rag. Guess any film — the page scores its <b>genre DNA</b> across subgenre, threat, setting, filming locations and decade.";
   const standfirst = el("p", "standfirst", DAILY_COPY);
   wrap.appendChild(standfirst);
 
@@ -303,7 +312,7 @@ export function renderGenreScan(root: HTMLElement) {
         { label: "Subgenre", value: target.subgenre },
         { label: "Threat", value: target.antagonist },
         { label: "Setting", value: target.setting },
-        { label: "Region", value: target.region },
+        { label: "Locations", value: target.locations.join(", ") || "Unknown" },
         { label: "Decade", value: `${target.decade}s` },
         ...(target.directors.length ? [{ label: "Director", value: target.directors.join(", ") }] : []),
       ],

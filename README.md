@@ -42,21 +42,24 @@ Every day hides one horror film. Guess any film and each guess is scored by how 
 | Subgenre | exact · 🟨 a neighbour in the taxonomy |
 | Threat (antagonist) | exact · 🟨 a neighbour |
 | Setting | exact · 🟨 a neighbour |
-| Region | exact |
+| Locations | exact (identical country lists) · 🟨 any shared country |
 | Decade | exact · 🟨 one decade away |
 
-Weighted score: Subgenre 30, Threat 25, Setting 20, Region 15, Decade 10. An exact hit is 100%; otherwise capped at 99. Guessing a *related* value — a slasher film when the answer is a giallo, a house when the answer is a cabin — lights the chip 🟨 rather than ⬛, so the game scores your sense of the genre rather than just right/wrong. Data: **499 curated films** in the generated `src/data/horrorGenres.ts`, from *The Cabinet of Dr. Caligari* (1920) to *The Blood Countess* (2026). Every film carries a hand-assigned subgenre, threat and setting, and links to Wikipedia and IMDb, so the game doubles as a genre primer.
+Weighted score: Subgenre 30, Threat 25, Setting 20, Locations 15, Decade 10. An exact hit is 100%; otherwise capped at 99. Guessing a *related* value — a slasher film when the answer is a giallo, a house when the answer is a cabin — lights the chip 🟨 rather than ⬛, so the game scores your sense of the genre rather than just right/wrong. Data: **838 films** in the generated `src/data/horrorGenres.ts` — 501 hand-curated plus 337 derived from the submitted film list. Curated films carry a hand-assigned subgenre, threat and setting; derived films use best-effort values from Wikipedia and Wikidata and are marked `derived: true`. All films link to Wikipedia and IMDb, so the game doubles as a genre primer.
+
+**Locations** are the countries where the film was shot (Wikidata `P915` → `P17`), shown as a comma-separated list. Wikidata has no filming-country data for roughly half the pool; those show `Unknown` and score black.
 
 ### How the pool is chosen
 
-The playable pool is deliberately built **one film per release month**, so the daily draw always lands somewhere sensible:
+The curated core was built **one film per release month**, so the daily draw always lands somewhere sensible:
 
 - **Modern coverage (2000–2026)** was picked month by month from a Wikidata sweep of every horror and horror-comedy release, ranked by an **acclaim-first blend** — Rotten Tomatoes / Metacritic score (55%), Wikipedia notability (22%) and worldwide box office (18%). Box office alone would have flattened the list to wide releases and buried films like *The Witch* and *Talk to Me*; acclaim alone let in total obscurities. The blend keeps both.
 - **Pre-2000** is a hand-curated historical set (138 films), weighted toward the canon.
 - Months with no qualifying release were **dropped**, and months whose top pick was not actually horror (a crime thriller, a superhero film) were **pivoted to real horror**.
-- Every row is hand-written — subgenre, threat, setting and a one-line blurb — because those four fields decide how the game scores and cannot be inferred reliably from structured data.
+- Every curated row is hand-written — subgenre, threat, setting and a one-line blurb — because those four fields decide how the game scores and cannot be inferred reliably from structured data.
+- The submitted film list (`submitted-films.json`, 512 films) is represented in full: films already in the pool are reused, and the remaining 337 get derived taxonomy from Wikipedia extracts and genre metadata. Re-run `npm run data` after changing that file.
 
-The playable pool is hand-curated; the wider **~9,400-film canon** it draws from comes from Wikidata (see [Horror-film data](#horror-film-data)).
+The playable pool is curated plus library-derived; the wider **~9,400-film canon** it draws from comes from Wikidata (see [Horror-film data](#horror-film-data)).
 
 ## Practice mode
 
@@ -185,7 +188,13 @@ Stats and per-day progress are keyed by game id, so a new game gets its own isol
 Genre Scan's canon is built **offline** and shipped as a static file, so the site makes no runtime network call.
 
 - `scripts/build-horror-data.mts` queries [Wikidata](https://www.wikidata.org) (CC0, no key) for every film tagged with *horror film* or any of its **subgenres** (plus a whitelist of horror genres that aren't subclasses — zombie film, slasher, monster, vampire, ghost, comedy horror, giallo, found footage, cannibal, splatter, body, folk) that also has an English Wikipedia article — title, year, director, country, and IMDb/Wikipedia links — and writes `public/horror-films.json`.
-- `scripts/build-horror-taxonomy.mts` merges the hand-curated `scripts/horror-taxonomy.json` + `horror-taxonomy-extra.json` (subgenre, threat, setting, blurb) with that canon, deriving region and decade from sourced data, and emits `src/data/horrorGenres.ts` (keyed by `Title (Year)` so remakes coexist). Unmatched rows are reported, never dropped silently.
+- `scripts/build-horror-data.mts` also pulls filming countries (`P915` → `P17`) from Wikidata into the canon.
+- `scripts/build-horror-taxonomy.mts` merges the hand-curated `scripts/horror-taxonomy.json` + `horror-taxonomy-extra.json` (subgenre, threat, setting, blurb) with that canon, deriving filming locations and decade from sourced data, then appends derived rows for the submitted film list via `scripts/submitted-films.mts`. It emits `src/data/horrorGenres.ts` (keyed by `Title (Year)` so remakes coexist). Unmatched curated rows are reported, never dropped silently.
 - `npm run data` runs both. Wikidata is queried in small bites (5-year bands for the spine, 300-film `VALUES` batches for enrichment) because a single fat query times out.
 
 The playable pool is deliberately curated — Wikidata's subgenre tagging is too uneven to score on directly — while the full canon is the seed for future games and a browsable lexicon.
+
+### What v1 leaves open
+
+- [dailies#7](https://github.com/therebelrobot/dailies/issues/7) — 441 of 838 films have no Wikidata filming country, so their Locations chip reads `Unknown`.
+- [dailies#8](https://github.com/therebelrobot/dailies/issues/8) — 337 submitted-film rows have heuristic taxonomy; 179 of them have no setting signal.

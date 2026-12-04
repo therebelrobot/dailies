@@ -152,11 +152,11 @@ export function renderHelpModal(gameId: string): HTMLElement {
         <li><b>Subgenre</b> — slasher, haunting, possession, creature, body, folk, giallo…</li>
         <li><b>Threat</b> — what the film is actually afraid of: human, ghost, demon, creature, cult…</li>
         <li><b>Setting</b> — house, woods, space, small town, institution…</li>
-        <li><b>Region</b> — the film's national cinema</li>
+        <li><b>Locations</b> — countries where the film was shot. Yellow if any country overlaps, green if the lists match exactly.</li>
         <li><b>Decade</b> — when it was made</li>
       </ul>
       ${SWATCHES}
-      <p>Score is the weighted overlap; <b>100%</b> is the film itself. Guessing <i>Halloween</i> when the answer is <i>Friday the 13th</i> stamps high — both American slashers in the wilderness. Guessing <i>Alien</i> against it sends you to space.</p>
+      <p>Score is the weighted overlap; <b>100%</b> is the film itself. Guessing <i>Halloween</i> when the answer is <i>Friday the 13th</i> stamps high — both American slashers in the wilderness. Guessing <i>Alien</i> against it sends you to space. Some older films have no recorded filming countries; those show <b>Unknown</b>.</p>
       <p><b>Practice:</b> the 🎲 tab deals a random film. Unlimited rounds — it never touches your streak or the almanac.</p>
       <div class="help-box">📖 <b>Learn the genre as you play.</b> Every guess and the answer card link to IMDb and Wikipedia; the wider canon is catalogued on the Horror Film Wiki.</div>`;
   }
