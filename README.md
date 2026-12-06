@@ -3,7 +3,7 @@
 Two daily guessing games sharing one engine and one daily puzzle clock, each with its own look. Built as a static site and deployed to Cloudflare Pages.
 
 - **🖖 Exobiology** — a daily Star Trek lifeform scan. Guess any Trek entity and converge on today's specimen across five attributes.
-- **🎬 Genre Scan** — a daily horror-film scan. Guess any film and converge on today's pick across five genre traits.
+- **🎬 Cinephobia** — a daily horror-film scan. Guess any film and converge on today's pick across five genre traits.
 
 Both games reset at **midnight ET** (America/New_York, DST-aware). Every visitor sees the same puzzle for the same calendar day, with no backend and no accounts.
 
@@ -34,7 +34,7 @@ Weighted score: Species 35, Affiliation 25, Quadrant 15, Era up to 15, Trait 10.
 
 Every entity carries a **Memory Alpha** link (see `memoryAlphaUrl`), surfaced on each guess, in the autocomplete hints, and on the end card — so the game doubles as a study tool for the canon behind each clue.
 
-### Genre Scan
+### Cinephobia
 Every day hides one horror film. Guess any film and each guess is scored by how close its **genre DNA** is to the answer across five traits:
 
 | Trait | Match |
@@ -85,7 +85,7 @@ The workflow can also run manually with an explicit UTC date (`YYYY-MM-DD`) for 
 The site is styled as a **newsstand zine** — a daily broadsheet the reader plays rather than a generic dark app. It lives entirely in CSS custom properties in `src/style.css`, so the whole look (and both editions) can be retuned in one place.
 
 - **Two editions.** `data-mode="day"` (default, cream paper) and `data-mode="night"` (dark newsprint). The choice is stored in `localStorage` under `dailies.mode` and applied to `<html>`; an inline script in `index.html` sets it before first paint so there is no flash. Toggle it with the 🌙/☀️ button in the running head.
-- **Two skins.** Each game carries a `skin` in `GAMES`: Exobiology is a warm sci-fi **fanzine** (tomato/gold), Genre Scan a **pulp horror rag** (blood red, grey newsprint stock, a typewriter voice for its standfirst). Accents are driven by `data-theme`.
+- **Two skins.** Each game carries a `skin` in `GAMES`: Exobiology is a warm sci-fi **fanzine** (tomato/gold), Cinephobia a **pulp horror rag** (blood red, grey newsprint stock, a typewriter voice for its standfirst). Accents are driven by `data-theme`.
 - **Mechanics as stamps.** Each guess is a row of rubber **stamps** — `● exact`, `◐ close`, `○ nothing`. State is carried by **colour, glyph and text together**, never colour alone. A ten-hole **punch-card** tracks attempts and a **convergence** meter shows how close the best guess is.
 - **Typography** is self-hosted (no CDN): Anton (display), Fraunces (serif), Space Mono (mono), Special Elite (the horror rag's typewriter), under `public/fonts/`.
 - Motion is minimal and disabled under `prefers-reduced-motion`.
@@ -112,7 +112,7 @@ src/
   games/
     shared.ts         stats modal, help modal, end card — used by the games
     exobiology.ts     Exobiology game logic
-    genrescan.ts      Genre Scan game logic
+    genrescan.ts      Cinephobia game logic
   data/
     exobiology.ts     Trek entity database
     horrorGenres.ts   GENERATED curated horror-film taxonomy (game data)
@@ -138,7 +138,7 @@ Requires Node (26 or current LTS) and npm.
 ```sh
 npm install
 npm run dev        # Vite dev server with HMR
-npm run data       # refresh the horror-film canon + regenerate the Genre Scan data
+npm run data       # refresh the horror-film canon + regenerate the Cinephobia data
 npm run test:submissions # test the nightly submission digest logic
 npm run build      # tsc typecheck, then vite build -> dist/
 npm run preview    # serve the production build locally
@@ -185,7 +185,7 @@ Stats and per-day progress are keyed by game id, so a new game gets its own isol
 
 ## Horror-film data
 
-Genre Scan's canon is built **offline** and shipped as a static file, so the site makes no runtime network call.
+Cinephobia's canon is built **offline** and shipped as a static file, so the site makes no runtime network call.
 
 - `scripts/build-horror-data.mts` queries [Wikidata](https://www.wikidata.org) (CC0, no key) for every film tagged with *horror film* or any of its **subgenres** (plus a whitelist of horror genres that aren't subclasses — zombie film, slasher, monster, vampire, ghost, comedy horror, giallo, found footage, cannibal, splatter, body, folk) that also has an English Wikipedia article — title, year, director, country, and IMDb/Wikipedia links — and writes `public/horror-films.json`.
 - `scripts/build-horror-data.mts` also pulls filming countries (`P915` → `P17`) from Wikidata into the canon.

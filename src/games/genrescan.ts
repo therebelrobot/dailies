@@ -148,7 +148,7 @@ function shareText(state: DayState, target: HorrorFilm): string {
   const won = state.result === "win";
   const tries = state.guesses.length;
   const lines = [
-    `🎬 Genre Scan No. ${puzzleNumber()}`,
+    `🎬 Cinephobia No. ${puzzleNumber()}`,
     won ? `I got it in ${tries} ${tries === 1 ? "try" : "tries"}!` : "I was stumped by today's film.",
   ];
   // A loss can run to ten rows; keep the grid compact and show only the last few.

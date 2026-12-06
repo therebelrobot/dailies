@@ -26,7 +26,7 @@ export const GAMES: GameUi[] = [
   },
   {
     id: "genrescan",
-    title: "Genre Scan",
+    title: "Cinephobia",
     emoji: "🎬",
     tagline: "A daily horror-film scan. Guess any film and converge on today's pick across five genre traits.",
     path: "/genrescan",
