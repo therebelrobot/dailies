@@ -15,7 +15,7 @@ const OPTIONS: Record<Exclude<SubmissionKind, "both">, SubmissionOption> = {
   movie: {
     kind: "movie",
     label: "Missing a movie?",
-    description: "Suggest a horror film for Genre Scan. Include an IMDb link so the title can be checked.",
+    description: "Suggest a horror film for Cinephobia. Include an IMDb link so the title can be checked.",
     cta: "Post a movie suggestion",
     issueLabel: "Movie issue",
     href: "https://github.com/therebelrobot/dailies/issues/1",
