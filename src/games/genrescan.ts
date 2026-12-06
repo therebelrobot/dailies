@@ -13,6 +13,11 @@ const game = GAMES.find((g) => g.id === "genrescan")!;
 
 const validFilm = (key: string) => FILMS.some((f) => f.key === key);
 
+/** Films with no reliable setting stay guessable in practice but are never daily answers. */
+export function dailyPool(): HorrorFilm[] {
+  return FILMS.filter((f) => f.setting !== "unknown");
+}
+
 type Chip = "hit" | "partial" | "miss";
 
 interface Scan {
@@ -70,7 +75,12 @@ function chipState(exact: boolean, adjacent: boolean): Chip {
 
 export function scan(guess: HorrorFilm, target: HorrorFilm): Scan {
   const subgenre = chipState(guess.subgenre === target.subgenre, related(SUBGENRE_GROUPS, guess.subgenre, target.subgenre));
-  const antagonist = chipState(guess.antagonist === target.antagonist, related(ANTAGONIST_GROUPS, guess.antagonist, target.antagonist));
+  const threatsMatch = guess.antagonists.length === target.antagonists.length &&
+    guess.antagonists.every((a) => target.antagonists.includes(a));
+  const antagonist = chipState(
+    threatsMatch,
+    guess.antagonists.some((a) => target.antagonists.some((b) => a === b || related(ANTAGONIST_GROUPS, a, b))),
+  );
   const setting = chipState(guess.setting === target.setting, related(SETTING_GROUPS, guess.setting, target.setting));
   const locations = locationChip(guess.locations, target.locations);
   const decade = chipState(guess.decade === target.decade, Math.abs(guess.decade - target.decade) === 10);
@@ -136,7 +146,7 @@ function guessRow(guess: HorrorFilm, s: Scan): { row: HTMLElement; scoreEl: HTML
 
   const chips = el("div", "chips");
   chips.appendChild(stampChip("Subgenre", guess.subgenre, s.subgenre));
-  chips.appendChild(stampChip("Threat", guess.antagonist, s.antagonist));
+  chips.appendChild(stampChip("Threat", guess.antagonists.join(", "), s.antagonist));
   chips.appendChild(stampChip("Setting", guess.setting, s.setting));
   chips.appendChild(stampChip("Locations", guess.locations.join(", ") || "Unknown", s.locations));
   chips.appendChild(stampChip("Decade", `${guess.decade}s`, s.decade));
@@ -175,7 +185,7 @@ function randomTarget(exclude: HorrorFilm[]): HorrorFilm {
 
 export function renderGenreScan(root: HTMLElement) {
   const day = dayIndex();
-  const dailyTarget = pickFor(FILMS, day, "genrescan");
+  const dailyTarget = pickFor(dailyPool(), day, "genrescan");
   const stats: GameStats = loadStats(game.id);
 
   let mode: "daily" | "practice" = "daily";
@@ -310,7 +320,7 @@ export function renderGenreScan(root: HTMLElement) {
       sources: filmSources(target),
       spec: [
         { label: "Subgenre", value: target.subgenre },
-        { label: "Threat", value: target.antagonist },
+        { label: "Threat", value: target.antagonists.join(", ") },
         { label: "Setting", value: target.setting },
         { label: "Locations", value: target.locations.join(", ") || "Unknown" },
         { label: "Decade", value: `${target.decade}s` },

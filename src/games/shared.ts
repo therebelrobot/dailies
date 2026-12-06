@@ -150,7 +150,7 @@ export function renderHelpModal(gameId: string): HTMLElement {
       <p>Every day hides one horror film. Guess any film and the game scores how close its <b>genre DNA</b> is to the answer, across five traits:</p>
       <ul>
         <li><b>Subgenre</b> — slasher, haunting, possession, creature, body, folk, giallo…</li>
-        <li><b>Threat</b> — what the film is actually afraid of: human, ghost, demon, creature, cult…</li>
+        <li><b>Threat</b> — what the film is afraid of: human, ghost, demon, creature, cult, a possessed object… Several can apply. Yellow if any threat overlaps, green if the lists match exactly.</li>
         <li><b>Setting</b> — house, woods, space, small town, institution…</li>
         <li><b>Locations</b> — countries where the film was shot. Yellow if any country overlaps, green if the lists match exactly.</li>
         <li><b>Decade</b> — when it was made</li>

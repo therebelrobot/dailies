@@ -88,15 +88,16 @@ function classify(text: string, rules: Array<[string, RegExp]>, fallback: string
   return fallback;
 }
 
-function antagonistFor(subgenre: string, text: string): string {
-  if (subgenre === "zombie") return "zombie";
-  if (subgenre === "vampire") return "vampire";
-  if (subgenre === "possession") return "demon";
-  if (subgenre === "haunting") return "ghost";
-  if (subgenre === "folk") return /\bcult\b|pagan/.test(text) ? "cult" : /\bwitch\b/.test(text) ? "witch" : "human";
-  if (subgenre === "creature") return /\bbear\b|\bdog\b|\bwolf\b|\banimal\b/i.test(text) && !/werewolf|wolfman/i.test(text) ? "animal" : "creature";
-  if (subgenre === "found-footage" || subgenre === "cosmic") return "unknown";
-  return "human";
+function antagonistFor(subgenre: string, text: string): string[] {
+  const one = (v: string) => [v];
+  if (subgenre === "zombie") return one("zombie");
+  if (subgenre === "vampire") return one("vampire");
+  if (subgenre === "possession") return one("demon");
+  if (subgenre === "haunting") return one("ghost");
+  if (subgenre === "folk") return one(/\bcult\b|pagan/.test(text) ? "cult" : /\bwitch\b/.test(text) ? "witch" : "human");
+  if (subgenre === "creature") return one(/\bbear\b|\bdog\b|\bwolf\b|\banimal\b/i.test(text) && !/werewolf|wolfman/i.test(text) ? "animal" : "creature");
+  if (subgenre === "found-footage" || subgenre === "cosmic") return one("unknown");
+  return one("human");
 }
 
 function blurbFor(extract: string, title: string, subgenre: string, setting: string, year: number): string {
@@ -172,9 +173,11 @@ async function loadExtracts(pages: string[]): Promise<Map<string, string>> {
 
 export interface DerivedRow {
   key: string; title: string; year: number; decade: number;
-  subgenre: string; antagonist: string; setting: string; locations: string[];
+  subgenre: string; antagonists: string[]; setting: string; locations: string[];
   directors: string[]; countries: string[]; imdb: string; wiki?: string;
   wikidataId: string; blurb: string; derived: true;
+  /** Source URL for the reviewed taxonomy (dailies#8). */
+  taxonomySource?: string;
 }
 
 /** Build rows for submitted films not represented by `takenKeys` / `takenImdb`. */
@@ -207,7 +210,7 @@ export async function deriveSubmittedFilms(takenKeys: Set<string>, takenImdb: Se
     return {
       key: `${o.title} (${o.year})`, title: o.title, year: o.year,
       decade: Math.floor(o.year / 10) * 10,
-      subgenre, antagonist: antagonistFor(subgenre, text), setting,
+      subgenre, antagonists: antagonistFor(subgenre, text), setting,
       locations: c?.locations ?? [],
       directors: c?.directors ?? [], countries: c?.countries ?? [],
       imdb: o.imdb_id, wiki: c?.wiki, wikidataId: c?.id ?? `imdb:${o.imdb_id}`,
@@ -221,11 +224,12 @@ export function renderDerivedRow(r: DerivedRow): string {
   const fields = [
     `key: ${JSON.stringify(r.key)}`, `title: ${JSON.stringify(r.title)}`, `year: ${r.year}`,
     `decade: ${r.decade}`, `subgenre: ${JSON.stringify(r.subgenre)}`,
-    `antagonist: ${JSON.stringify(r.antagonist)}`, `setting: ${JSON.stringify(r.setting)}`,
+    `antagonists: ${JSON.stringify(r.antagonists)}`, `setting: ${JSON.stringify(r.setting)}`,
     `locations: ${JSON.stringify(r.locations)}`, `directors: ${JSON.stringify(r.directors)}`,
     `countries: ${JSON.stringify(r.countries)}`, `imdb: ${JSON.stringify(r.imdb)}`,
     r.wiki ? `wiki: ${JSON.stringify(r.wiki)}` : null,
     `wikidataId: ${JSON.stringify(r.wikidataId)}`, `blurb: ${JSON.stringify(r.blurb)}`,
+    r.taxonomySource ? `taxonomySource: ${JSON.stringify(r.taxonomySource)}` : null,
     `derived: true`,
   ].filter(Boolean);
   return `  {\n    ${fields.join(",\n    ")},\n  },`;
@@ -237,13 +241,18 @@ if (process.argv.includes("--sample")) {
   const submitted = (JSON.parse(await readFile(FILMS_FILE, "utf8")) as { films: SubmittedFilm[] }).films;
   const byKey = new Map(submitted.map((o) => [`${o.title} (${o.year})`, o]));
   const sample = [...rows].sort((a, b) => a.title.localeCompare(b.title)).filter((_, i) => i % 19 === 0).slice(0, 18);
-  const tally = (field: "subgenre" | "antagonist" | "setting") =>
-    Object.fromEntries([...rows.reduce((m, r) => m.set(r[field], (m.get(r[field]) ?? 0) + 1), new Map<string, number>())].sort((a, b) => b[1] - a[1]));
+  const tally = (field: "subgenre" | "antagonists" | "setting") => {
+    const counts = new Map<string, number>();
+    for (const r of rows) {
+      for (const v of field === "antagonists" ? r.antagonists : [r[field]]) counts.set(v, (counts.get(v) ?? 0) + 1);
+    }
+    return Object.fromEntries([...counts].sort((a, b) => b[1] - a[1]));
+  };
   console.log(JSON.stringify({
     derivedRows: rows.length,
     sample: sample.map((r) => ({ ...r, filmCategory: byKey.get(r.key)?.category })),
     distribution: {
-      subgenre: tally("subgenre"), antagonist: tally("antagonist"), setting: tally("setting"),
+      subgenre: tally("subgenre"), antagonists: tally("antagonists"), setting: tally("setting"),
       withFilmingCountry: rows.filter((r) => r.locations.length).length,
     },
   }, null, 2));

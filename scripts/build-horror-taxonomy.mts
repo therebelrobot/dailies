@@ -21,7 +21,8 @@ interface CuratedRow {
   title: string;
   year: number;
   subgenre: string;
-  antagonist: string;
+  /** One or more threats; strings in the curated JSON are normalised to arrays. */
+  antagonist: string | string[];
   setting: string;
   blurb: string;
   /** optional Wikidata QID override when title matching is ambiguous */
@@ -66,6 +67,25 @@ for (const file of CURATED_FILES) {
   }
 }
 const canon = (JSON.parse(await readFile(CANON, "utf8")) as { films: CanonFilm[] }).films;
+
+/** Human-reviewed taxonomy for derived submitted-film rows (see dailies#8). */
+interface TaxonomyOverride {
+  key: string;
+  subgenre: string;
+  antagonists: string[];
+  setting: string;
+  blurb: string;
+  sources: string[];
+  changed?: boolean;
+}
+let taxonomyByKey = new Map<string, TaxonomyOverride>();
+try {
+  const data = JSON.parse(await readFile(resolve(ROOT, "taxonomy-overrides.json"), "utf8")) as { entries: TaxonomyOverride[] };
+  taxonomyByKey = new Map(data.entries.map((e) => [e.key, e]));
+  console.log(`Reviewed taxonomy overrides: ${data.entries.length}`);
+} catch {
+  console.log("  (no taxonomy-overrides.json — using heuristic derived taxonomy)");
+}
 
 const byId = new Map(canon.map((f) => [f.id, f]));
 const byTitle = new Map<string, CanonFilm[]>();
@@ -122,10 +142,34 @@ const derived = await deriveSubmittedFilms(
 );
 console.log(`Submitted-film rows derived: ${derived.length}`);
 
+// Apply reviewed taxonomy and record its source on every derived row.
+let reviewed = 0;
+let changed = 0;
+let unknownSettings = 0;
+const unreviewed: string[] = [];
+for (const r of derived) {
+  const o = taxonomyByKey.get(r.key);
+  if (!o) {
+    unreviewed.push(r.key);
+    continue;
+  }
+  reviewed++;
+  const sameThreats = o.antagonists.length === r.antagonists.length && o.antagonists.every((v, i) => v === r.antagonists[i]);
+  if (o.subgenre !== r.subgenre || !sameThreats || o.setting !== r.setting || o.blurb !== r.blurb) changed++;
+  r.subgenre = o.subgenre;
+  r.antagonists = [...new Set(o.antagonists)].sort();
+  r.setting = o.setting;
+  r.blurb = o.blurb;
+  r.taxonomySource = o.sources[0];
+}
+unknownSettings = derived.filter((r) => r.setting === "unknown").length;
+console.log(`Reviewed derived rows: ${reviewed}/${derived.length} (${changed} changed, ${unknownSettings} unknown settings remain)`);
+if (unreviewed.length) console.log(`Unreviewed derived rows (${unreviewed.length}):\n  ${unreviewed.slice(0, 20).join("\n  ")}`);
+
 // ---- emit ----
 const uniq = (xs: string[]) => [...new Set(xs)].sort();
 const subgenres = uniq(matched.map((m) => m.row.subgenre));
-const antagonists = uniq(matched.map((m) => m.row.antagonist));
+const antagonists = uniq([...matched.flatMap((m) => Array.isArray(m.row.antagonist) ? m.row.antagonist : [m.row.antagonist]), ...derived.flatMap((r) => r.antagonists), "object", "unknown"]);
 // Derived rows use "unknown" when no setting signal is present in the sources.
 const settings = uniq([...matched.map((m) => m.row.setting), "unknown"]);
 const union = (name: string, vals: string[]) =>
@@ -142,7 +186,7 @@ const rows = matched
       `year: ${m.row.year}`,
       `decade: ${Math.floor(m.row.year / 10) * 10}`,
       `subgenre: ${JSON.stringify(m.row.subgenre)}`,
-      `antagonist: ${JSON.stringify(m.row.antagonist)}`,
+      `antagonists: ${JSON.stringify([...new Set(Array.isArray(m.row.antagonist) ? m.row.antagonist : [m.row.antagonist])].sort())}`,
       `setting: ${JSON.stringify(m.row.setting)}`,
       `locations: ${JSON.stringify(f.locations ?? [])}`,
       `directors: ${JSON.stringify(f.directors)}`,
@@ -178,12 +222,15 @@ export interface HorrorFilm {
   /** decade start, e.g. 1980 */
   decade: number;
   subgenre: Subgenre;
-  antagonist: Antagonist;
+  /** Every threat that applies to the film, sorted; one is common, several possible. */
+  antagonists: Antagonist[];
   setting: Setting;
   /** Countries where the film was shot, from Wikidata P915 -> P17. */
   locations: string[];
   /** True for rows derived from the submitted-film list rather than hand-curated. */
   derived?: boolean;
+  /** Source URL for the reviewed taxonomy (dailies#8). */
+  taxonomySource?: string;
   directors: string[];
   countries: string[];
   imdb?: string;
