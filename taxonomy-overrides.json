@@ -1,0 +1,4458 @@
+{
+  "entries": [
+    {
+      "key": "10 Cloverfield Lane (2016)",
+      "subgenre": "psychological",
+      "setting": "isolated",
+      "blurb": "After a car crash, a young woman wakes up in an underground bunker with two men who insist the surface of Earth is uninhabitable.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/10_Cloverfield_Lane"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "30 Days of Night (2007)",
+      "subgenre": "vampire",
+      "setting": "small-town",
+      "blurb": "The story focuses on an Alaskan town beset by vampires as it enters into a 30-day-long polar night.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/30_Days_of_Night_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "vampire"
+      ]
+    },
+    {
+      "key": "30 Days of Night: Dark Days (2010)",
+      "subgenre": "vampire",
+      "setting": "city",
+      "blurb": "A year after vampires decimated an Alaskan town, Stella Oleson travels to Los Angeles to hunt the vampire queen Lilith.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/30_Days_of_Night:_Dark_Days"
+      ],
+      "changed": true,
+      "antagonists": [
+        "vampire",
+        "human"
+      ]
+    },
+    {
+      "key": "A Creature Was Stirring (2023)",
+      "subgenre": "creature",
+      "antagonists": [
+        "creature",
+        "human"
+      ],
+      "setting": "house",
+      "blurb": "A nurse caring for her daughter's affliction struggles to hide her secrets when strangers shelter during a lethal blizzard.",
+      "sources": [
+        "https://www.tributemovies.com/movie/A-Creature-Was-Stirring/174726/"
+      ],
+      "changed": true
+    },
+    {
+      "key": "A Cursed Man (2024)",
+      "subgenre": "folk",
+      "antagonists": [
+        "witch"
+      ],
+      "setting": "unknown",
+      "blurb": "A documentary filmmaker explores witchcraft and occult practices, asking practitioners whether they will place a curse on him.",
+      "sources": [
+        "https://www.rottentomatoes.com/m/a_cursed_man"
+      ],
+      "changed": true
+    },
+    {
+      "key": "A Nightmare on Elm Street (2010)",
+      "subgenre": "slasher",
+      "setting": "small-town",
+      "blurb": "A group of teenagers living on one street are stalked and murdered in their dreams by a disfigured man named Freddy Krueger.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_(2010_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human",
+        "ghost"
+      ]
+    },
+    {
+      "key": "A Nightmare on Elm Street Part 2: Freddy's Revenge (1985)",
+      "subgenre": "slasher",
+      "setting": "house",
+      "blurb": "A teenager begins having recurring nightmares about Freddy Krueger after moving into the former home of Nancy Thompson.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_2:_Freddy%27s_Revenge"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human",
+        "ghost"
+      ]
+    },
+    {
+      "key": "Abraham's Boys: A Dracula Story (2025)",
+      "subgenre": "vampire",
+      "setting": "rural",
+      "blurb": "Nearly two decades after Dracula, Mina and Abraham Van Helsing raise their sons in an isolated California valley, where creatures haunt the night.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Abraham%27s_Boys_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "vampire"
+      ]
+    },
+    {
+      "key": "Alien Abduction (2014)",
+      "subgenre": "found-footage",
+      "setting": "woods",
+      "blurb": "An autistic boy's video journal records his family's camping trip near Brown Mountain, North Carolina, where strange lights precede their abduction.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alien_Abduction_(2014_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Alien Resurrection (1997)",
+      "subgenre": "creature",
+      "setting": "space",
+      "blurb": "In the film, set 200 years after Alien 3 (1992), Ellen Ripley is cloned and an Alien queen is surgically removed from her body.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alien_Resurrection"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Alien: Covenant (2017)",
+      "subgenre": "creature",
+      "setting": "space",
+      "blurb": "It follows the crew of a colony ship that lands on an uncharted planet and makes a terrifying discovery.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alien:_Covenant"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Alien³ (1992)",
+      "subgenre": "creature",
+      "setting": "institution",
+      "blurb": "Ripley and an Alien organism are the only survivors of an escape pod crash on a planet housing a penal colony of violent male inmates.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alien_3"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature",
+        "human"
+      ]
+    },
+    {
+      "key": "Aliens vs Predator: Requiem (2007)",
+      "subgenre": "creature",
+      "setting": "small-town",
+      "blurb": "An Alien-Predator hybrid escapes a crashed Predator ship and makes its way to the nearby small town of Gunnison, Colorado.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aliens_vs._Predator:_Requiem"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Aliens: Zone of Silence (2017)",
+      "subgenre": "found-footage",
+      "setting": "rural",
+      "blurb": "A woman searches the Mexican desert for her vanished brother and discovers an extraterrestrial presence hiding an otherworldly secret.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aliens:_Zone_of_Silence"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "An American Werewolf in Paris (1997)",
+      "subgenre": "creature",
+      "setting": "city",
+      "blurb": "An American tourist in Paris is drawn into a werewolf society that uses an underground nightclub to lure victims to be killed.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/An_American_Werewolf_in_Paris"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Anaconda (1997)",
+      "subgenre": "creature",
+      "setting": "woods",
+      "blurb": "A documentary crew in the Amazon rainforest is led by a snake hunter hunting down a giant, legendary green anaconda.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Anaconda_(1997_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "animal"
+      ]
+    },
+    {
+      "key": "Anaconda (2025)",
+      "subgenre": "creature",
+      "setting": "woods",
+      "blurb": "A group of childhood friends trying to remake the 1997 film are attacked by a giant and murderous anaconda.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Anaconda_(2025_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "animal"
+      ]
+    },
+    {
+      "key": "Annabelle (2014)",
+      "subgenre": "possession",
+      "setting": "house",
+      "blurb": "A vintage doll given to an expectant mother becomes the focus of paranormal activity after a cult murder in her Santa Monica home.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Annabelle_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "object",
+        "demon",
+        "human"
+      ]
+    },
+    {
+      "key": "Another Simple Favor (2025)",
+      "subgenre": "psychological",
+      "setting": "small-town",
+      "blurb": "Stephanie Smothers is drawn to Capri for Emily Nelson's wedding, where old grudges and a mafia-connected family turn deadly.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Another_Simple_Favor"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Apollo 18 (2011)",
+      "subgenre": "found-footage",
+      "setting": "space",
+      "blurb": "The premise is that the cancelled Apollo 18 mission actually landed on the Moon in December 1974, but never returned.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Apollo_18_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Arachnid (2001)",
+      "subgenre": "creature",
+      "setting": "isolated",
+      "blurb": "A medical expedition to a South Pacific island is attacked by a giant alien spider and mutated insects after a stealth pilot crashes there.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Arachnid_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Area 51 (2015)",
+      "subgenre": "found-footage",
+      "setting": "institution",
+      "blurb": "Three friends plan to infiltrate Area 51 after one of them returns from the base dazed and obsessed with aliens.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Area_51_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "unknown"
+      ]
+    },
+    {
+      "key": "Await Further Instructions (2018)",
+      "subgenre": "psychological",
+      "setting": "house",
+      "blurb": "A dysfunctional family is trapped in their house on Christmas by a black membrane that sends cryptic instructions through the television.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Await_Further_Instructions"
+      ],
+      "changed": true,
+      "antagonists": [
+        "unknown"
+      ]
+    },
+    {
+      "key": "Azrael (2024)",
+      "subgenre": "folk",
+      "setting": "woods",
+      "blurb": "After the Rapture, a woman flees a forest-dwelling cult that plans to sacrifice her to demonic creatures drawn to human flesh.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Azrael_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "cult",
+        "creature"
+      ]
+    },
+    {
+      "key": "Babygirl (2024)",
+      "subgenre": "psychological",
+      "setting": "institution",
+      "blurb": "A high-powered CEO puts her career and family on the line when she begins an affair with a much younger intern.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Babygirl"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Beetlejuice Beetlejuice (2024)",
+      "subgenre": "haunting",
+      "setting": "house",
+      "blurb": "Lydia Deetz, now a mother, struggles to keep her family together as Betelgeuse returns to haunt her in Winter River.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Beetlejuice_Beetlejuice"
+      ],
+      "changed": true,
+      "antagonists": [
+        "ghost"
+      ]
+    },
+    {
+      "key": "Behind the Mask: The Rise of Leslie Vernon (2006)",
+      "subgenre": "slasher",
+      "setting": "small-town",
+      "blurb": "A journalist and her crew document an aspiring serial killer who models himself according to slasher film conventions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Behind_the_Mask:_The_Rise_of_Leslie_Vernon"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Better Watch Out (2017)",
+      "subgenre": "psychological",
+      "setting": "suburb",
+      "blurb": "On a quiet suburban street, a babysitter must defend a 12-year-old child from intruders, only to discover it is far from a normal home invasion.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Better_Watch_Out"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Beyond the Sky (2018)",
+      "subgenre": "found-footage",
+      "setting": "unknown",
+      "blurb": "A documentary filmmaker and his crew set out to expose alien abductees, only to uncover a disturbing truth through a young woman.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Beyond_the_Sky_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Bit (2019)",
+      "subgenre": "vampire",
+      "setting": "city",
+      "blurb": "Laurel, a trans girl spending the summer in Los Angeles, is turned into a vampire and clashes with an all-female coven that forbids men.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bit_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "vampire"
+      ]
+    },
+    {
+      "key": "Black Christmas (2006)",
+      "subgenre": "slasher",
+      "setting": "house",
+      "blurb": "A group of sorority sisters are stalked and murdered in their house during a winter storm.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Black_Christmas_(2006_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Black Friday (2021)",
+      "subgenre": "body",
+      "setting": "city",
+      "blurb": "A parasitic organism mutates a toy-store employee into a monster as anxious shoppers gather for a Black Friday sale.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Black_Friday_(2021_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Black Friday (1940)",
+      "subgenre": "body",
+      "setting": "city",
+      "blurb": "A professor survives brain surgery that implants part of a gangster's brain, then begins behaving like the dead criminal.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Black_Friday_(1940_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Blade (1998)",
+      "subgenre": "vampire",
+      "setting": "city",
+      "blurb": "Blade, a human with vampire strengths but not their weaknesses, battles other vampires.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Blade_(1998_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "vampire"
+      ]
+    },
+    {
+      "key": "Blade: Trinity (2004)",
+      "subgenre": "vampire",
+      "setting": "city",
+      "blurb": "Vampire leader Danica Talos has framed Blade for numerous murders, and alongside a team of rogue vampire hunters, he must fight Dracula.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Blade:_Trinity"
+      ],
+      "changed": true,
+      "antagonists": [
+        "vampire"
+      ]
+    },
+    {
+      "key": "Blair Witch (2016)",
+      "subgenre": "found-footage",
+      "setting": "woods",
+      "blurb": "A group of college students and local guides venture into Maryland's Black Hills Forest to investigate the disappearance of Heather Donahue.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Blair_Witch_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "ghost"
+      ]
+    },
+    {
+      "key": "Blood and Chocolate (2007)",
+      "subgenre": "creature",
+      "setting": "city",
+      "blurb": "A young werewolf in Bucharest resists her pack leader's demand that she become his mate and falls for a human graphic novelist.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Blood_%26_Chocolate_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Bloody Axe Wound (2024)",
+      "subgenre": "slasher",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "small-town",
+      "blurb": "Abbie Bladecut comes of age as the daughter of a famous serial killer, with violent and genre-blending consequences.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bloody_Axe_Wound"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Bloody Muscle Body Builder in Hell (1995)",
+      "subgenre": "haunting",
+      "setting": "house",
+      "blurb": "A bodybuilder and his ex-girlfriend investigate a haunted house with a psychic and find themselves trapped inside by a bloodthirsty ghost.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bloody_Muscle_Body_Builder_in_Hell"
+      ],
+      "changed": true,
+      "antagonists": [
+        "ghost"
+      ]
+    },
+    {
+      "key": "Bones and All (2022)",
+      "subgenre": "body",
+      "setting": "road",
+      "blurb": "Two young cannibals develop feelings for each other during a road trip across the United States in the late 1980s.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bones_and_All"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Book of Shadows: Blair Witch 2 (2000)",
+      "subgenre": "psychological",
+      "setting": "woods",
+      "blurb": "A group fascinated by the Blair Witch mythology venture into the Black Hills and experience supernatural phenomena and psychological unraveling.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Book_of_Shadows:_Blair_Witch_2"
+      ],
+      "changed": true,
+      "antagonists": [
+        "ghost"
+      ]
+    },
+    {
+      "key": "Bound (1996)",
+      "subgenre": "psychological",
+      "setting": "city",
+      "blurb": "A gun moll longs to escape her mobster boyfriend and hatches a scheme with an ex-convict lover to steal $2 million of Mafia money.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bound_(1996_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Bride of Chucky (1998)",
+      "subgenre": "possession",
+      "setting": "small-town",
+      "blurb": "Chucky, a doll possessed by a serial killer, returns with his lover Tiffany, whose soul is also transferred into a doll.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bride_of_Chucky"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human",
+        "object"
+      ]
+    },
+    {
+      "key": "Bride of Re-Animator (1990)",
+      "subgenre": "body",
+      "setting": "institution",
+      "blurb": "Doctors Herbert West and Dan Cain attempt to create a living woman from reassembled body parts, with grisly results.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bride_of_Re-Animator"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human",
+        "creature"
+      ]
+    },
+    {
+      "key": "Buddy (2026)",
+      "subgenre": "creature",
+      "setting": "institution",
+      "blurb": "Children trapped inside a surreal 1990s children's television series must find a way to escape their malevolent unicorn host.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Buddy_(2026_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Buffet Infinity (2026)",
+      "subgenre": "found-footage",
+      "setting": "small-town",
+      "blurb": "In fictional Westridge County, two restaurants fight for dominance, spawning cults, sinkholes and other apocalyptic events.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Buffet_Infinity"
+      ],
+      "changed": true,
+      "antagonists": [
+        "cult"
+      ]
+    },
+    {
+      "key": "Child's Play (2019)",
+      "subgenre": "slasher",
+      "setting": "house",
+      "blurb": "A family is terrorized by a high-tech doll that malfunctions and becomes hostile and murderous.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Child%27s_Play_(2019_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "object"
+      ]
+    },
+    {
+      "key": "Child's Play 2 (1990)",
+      "subgenre": "slasher",
+      "setting": "house",
+      "blurb": "Chucky continues his pursuit of Andy Barclay, now in foster care, and transfers his soul into the boy after being resurrected.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Child%27s_Play_2"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human",
+        "object"
+      ]
+    },
+    {
+      "key": "Child's Play 3 (1991)",
+      "subgenre": "slasher",
+      "setting": "institution",
+      "blurb": "A now 16-year-old Andy Barclay enrolls at Kent Military School, unknowingly bringing Chucky with him.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Child%27s_Play_3"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human",
+        "object"
+      ]
+    },
+    {
+      "key": "Children of the Corn (2020)",
+      "subgenre": "slasher",
+      "setting": "small-town",
+      "blurb": "In the farming community of Rylstone, a boy emerges from the cornfield and slaughters the residents of the children's home.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Children_of_the_Corn_(2020_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "cult"
+      ]
+    },
+    {
+      "key": "Christine (1983)",
+      "subgenre": "psychological",
+      "setting": "small-town",
+      "blurb": "A bullied teenager buys a sentient 1958 Plymouth Fury that exhibits a toxic personality and becomes a bad influence on him.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Christine_(1983_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "object"
+      ]
+    },
+    {
+      "key": "Clown in a Cornfield (2025)",
+      "subgenre": "slasher",
+      "setting": "small-town",
+      "blurb": "A teenage girl moves to a decaying Midwestern town, only to find herself and her friends targeted by a killer disguised as the local clown mascot.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Clown_in_a_Cornfield_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Cobweb (2023)",
+      "subgenre": "haunting",
+      "setting": "house",
+      "blurb": "A shy eight-year-old hears tapping from inside his bedroom wall and a voice claiming his parents trapped her there.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cobweb_(2023_American_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human",
+        "ghost"
+      ]
+    },
+    {
+      "key": "Cold Storage (2026)",
+      "subgenre": "creature",
+      "setting": "institution",
+      "blurb": "Authorities attempt to contain a parasitic fungus that leaks out of an abandoned military base.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cold_Storage_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Communion (1989)",
+      "subgenre": "cosmic",
+      "setting": "isolated",
+      "blurb": "A family experiences an extraterrestrial phenomenon at a remote wilderness home, during which the father is abducted by visitors.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Communion_(1989_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Companion (2025)",
+      "subgenre": "psychological",
+      "setting": "cabin",
+      "blurb": "A couple's weekend getaway with friends at a remote cabin unravels after a revelation that one guest is a companion robot.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Companion_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "object",
+        "human"
+      ]
+    },
+    {
+      "key": "Constantine (2005)",
+      "subgenre": "possession",
+      "setting": "city",
+      "blurb": "John Constantine, a cynical exorcist who perceives half-angels and half-demons, travels between Earth and Hell.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Constantine_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "demon"
+      ]
+    },
+    {
+      "key": "Cult of Chucky (2017)",
+      "subgenre": "slasher",
+      "setting": "institution",
+      "blurb": "Chucky returns to terrorize Nica, who is confined to an asylum for the criminally insane.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cult_of_Chucky"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human",
+        "object"
+      ]
+    },
+    {
+      "key": "Curse of Chucky (2013)",
+      "subgenre": "slasher",
+      "setting": "house",
+      "blurb": "A mysterious package containing a Good Guys doll arrives at the home of a paraplegic woman and her mother, unleashing Chucky.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Curse_of_Chucky"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human",
+        "object"
+      ]
+    },
+    {
+      "key": "Curse of the Blair Witch (1999)",
+      "subgenre": "found-footage",
+      "antagonists": [
+        "ghost",
+        "witch"
+      ],
+      "setting": "small-town",
+      "blurb": "A mockumentary presents the fabricated legend of Elly Kedward, accused of witchcraft in Blair, Maryland, as real.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Blair_Witch_Project"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Cursed (2005)",
+      "subgenre": "creature",
+      "setting": "city",
+      "blurb": "Two orphaned siblings are attacked by a werewolf loose in Los Angeles.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cursed_(2005_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Death of a Unicorn (2025)",
+      "subgenre": "creature",
+      "setting": "house",
+      "blurb": "A father and daughter on a weekend retreat accidentally hit and kill a unicorn en route to a billionaire's house, where its regenerative powers are coveted.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Death_of_a_Unicorn"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature",
+        "human"
+      ]
+    },
+    {
+      "key": "Deathgasm (2015)",
+      "subgenre": "possession",
+      "setting": "small-town",
+      "blurb": "A teenage heavy metal band acquires ancient sheet music and unwittingly summons an evil entity known as The Blind One.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Deathgasm"
+      ],
+      "changed": true,
+      "antagonists": [
+        "demon"
+      ]
+    },
+    {
+      "key": "Deathgasm II: Goremageddon (2026)",
+      "subgenre": "possession",
+      "antagonists": [
+        "demon"
+      ],
+      "setting": "small-town",
+      "blurb": "A few years after surviving a demon apocalypse, Brodie is washed-up and broke when chaos returns.",
+      "sources": [
+        "https://www.rottentomatoes.com/m/deathgasm_ii_goremageddon"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Disturbia (2007)",
+      "subgenre": "psychological",
+      "setting": "suburb",
+      "blurb": "A 17-year-old placed on house arrest for assaulting his teacher spies on his neighbors, suspecting one is a serial killer.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Disturbia_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Doc of Chucky (2024)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "unknown"
+      ],
+      "setting": "unknown",
+      "blurb": "A documentary survey of the Child's Play franchise with cast, crew, critics and behind-the-scenes archival material.",
+      "sources": [
+        "https://www.rottentomatoes.com/m/doc_of_chucky"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Dr. Phibes Rises Again (1972)",
+      "subgenre": "body",
+      "setting": "isolated",
+      "blurb": "Phibes returns to seek eternal life in Egypt, pursuing a centuries-old man who holds the ancient secrets he needs.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dr._Phibes_Rises_Again"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Dracula 2000 (2000)",
+      "subgenre": "vampire",
+      "setting": "city",
+      "blurb": "Count Dracula, escaped from Van Helsing's captivity, arrives in 21st-century New Orleans and seeks out Van Helsing's modern-day daughter Mary Heller.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dracula_2000"
+      ],
+      "changed": true,
+      "antagonists": [
+        "vampire"
+      ]
+    },
+    {
+      "key": "Dracula II: Ascension (2003)",
+      "subgenre": "vampire",
+      "setting": "institution",
+      "blurb": "A medical student receives Dracula's corpse at a New Orleans morgue and studies it, only to become infected by the vampire.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dracula_II:_Ascension"
+      ],
+      "changed": true,
+      "antagonists": [
+        "vampire"
+      ]
+    },
+    {
+      "key": "Dracula III: Legacy (2005)",
+      "subgenre": "vampire",
+      "setting": "rural",
+      "blurb": "A defrocked priest and a hunter travel to war-torn Romania to track Dracula to his castle in the Carpathian Mountains.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dracula_III:_Legacy"
+      ],
+      "changed": true,
+      "antagonists": [
+        "vampire"
+      ]
+    },
+    {
+      "key": "Dust Bunny (2025)",
+      "subgenre": "creature",
+      "setting": "house",
+      "blurb": "A hit man is approached by an eight-year-old girl to kill the monster under her bed that she claims ate her family.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dust_Bunny"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Eight Legged Freaks (2002)",
+      "subgenre": "creature",
+      "setting": "small-town",
+      "blurb": "Spiders exposed to mutagenic toxic waste grow to colossal sizes and attack a small American mining town.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eight_Legged_Freaks"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Equinox (1970)",
+      "subgenre": "creature",
+      "setting": "woods",
+      "blurb": "Four young people picnicking in a California canyon stumble upon an ancient book used to conjure demons and unleash evil creatures.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Equinox_(1970_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "object",
+        "demon",
+        "creature"
+      ]
+    },
+    {
+      "key": "Escape Room: Tournament of Champions (2021)",
+      "subgenre": "psychological",
+      "setting": "institution",
+      "blurb": "Six people try to survive a new series of more deadly escape rooms.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Escape_Room:_Tournament_of_Champions"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Evil Dead II (1987)",
+      "subgenre": "possession",
+      "setting": "cabin",
+      "blurb": "Ash Williams vacations at a remote cabin in the woods, where an audio tape unleashes demons that possess and torment him.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Evil_Dead_II"
+      ],
+      "changed": true,
+      "antagonists": [
+        "object",
+        "demon"
+      ]
+    },
+    {
+      "key": "Exists (2014)",
+      "subgenre": "found-footage",
+      "setting": "woods",
+      "blurb": "A group of friends are hunted by something in the woods of East Texas.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Exists_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Exorcist II: The Heretic (1977)",
+      "subgenre": "possession",
+      "setting": "institution",
+      "blurb": "A priest investigates the death of the exorcist who freed Regan MacNeil from the demon Pazuzu four years earlier.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Exorcist_II:_The_Heretic"
+      ],
+      "changed": true,
+      "antagonists": [
+        "demon"
+      ]
+    },
+    {
+      "key": "Exorcist: The Beginning (2004)",
+      "subgenre": "possession",
+      "setting": "rural",
+      "blurb": "Father Lankester Merrin, whose faith was renounced after World War II, discovers dark occurrences while excavating in Kenya.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Exorcist:_The_Beginning"
+      ],
+      "changed": true,
+      "antagonists": [
+        "demon"
+      ]
+    },
+    {
+      "key": "Extraterrestrial (2014)",
+      "subgenre": "creature",
+      "setting": "cabin",
+      "blurb": "A group of friends at a remote cabin find a crashed alien spacecraft and must defend themselves against an alien onslaught.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Extraterrestrial_(2014_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Eyes of Fire (1983)",
+      "subgenre": "folk",
+      "setting": "woods",
+      "blurb": "Set in 1750 on the American frontier, a preacher and his followers are banished and tormented by the spirits of French colonialists in a remote forest.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eyes_of_Fire_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "ghost"
+      ]
+    },
+    {
+      "key": "Fear (1996)",
+      "subgenre": "psychological",
+      "setting": "suburb",
+      "blurb": "The wealthy Walker family's perfect life is threatened when teenage daughter Nicole dates a mysterious young man who turns out to be a violent sociopath.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fear_(1996_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Femme (2023)",
+      "subgenre": "psychological",
+      "setting": "city",
+      "blurb": "A London drag performer, traumatised after a brutal attack, recognises his assailant in a gay sauna and sets out to exact revenge.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Femme_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Fight Club (1999)",
+      "subgenre": "psychological",
+      "setting": "city",
+      "blurb": "A white-collar drone forms a fight club with a soap salesman and becomes embroiled with an impoverished woman named Marla Singer.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fight_Club"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Final Destination 3 (2006)",
+      "subgenre": "psychological",
+      "setting": "city",
+      "blurb": "A high school graduate has a premonition that her roller coaster will derail, but after she saves classmates, Death begins hunting the survivors.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Final_Destination_3"
+      ],
+      "changed": true,
+      "antagonists": [
+        "unknown"
+      ]
+    },
+    {
+      "key": "Fire in the Sky (1993)",
+      "subgenre": "cosmic",
+      "setting": "woods",
+      "blurb": "A group of loggers witness a UFO in the forests of northern Arizona, and one crew member disappears, later claiming alien abduction.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fire_in_the_Sky"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Five Nights at Freddy's (2023)",
+      "subgenre": "possession",
+      "setting": "institution",
+      "blurb": "A troubled security guard starts a job at an abandoned pizzeria, where animatronic mascots are possessed by the spirits of murdered children.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Five_Nights_at_Freddy%27s_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "ghost",
+        "object",
+        "human"
+      ]
+    },
+    {
+      "key": "Five Nights at Freddy's 2 (2025)",
+      "subgenre": "possession",
+      "setting": "institution",
+      "blurb": "Abby Schmidt is manipulated by the Marionette, an animatronic from the original Freddy Fazbear's Pizza, who plots revenge against adults.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Five_Nights_at_Freddy%27s_2_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "ghost",
+        "object"
+      ]
+    },
+    {
+      "key": "Forbidden Fruits (2026)",
+      "subgenre": "folk",
+      "setting": "city",
+      "blurb": "Three glamorous Dallas saleswomen reveal themselves as a coven of witches conducting rituals in a shopping mall store's basement.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Forbidden_Fruits"
+      ],
+      "changed": true,
+      "antagonists": [
+        "witch"
+      ]
+    },
+    {
+      "key": "Freaked (1993)",
+      "subgenre": "body",
+      "setting": "institution",
+      "blurb": "A former child star takes an endorsement for a dubious fertilizer and is mutated into a sideshow freak in a South American town.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Freaked"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Friday the 13th (2009)",
+      "subgenre": "slasher",
+      "setting": "woods",
+      "blurb": "Clay Miller searches for his missing sister Whitney, who is captured by Jason Voorhees while camping in woodland at Crystal Lake.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Friday_the_13th_(2009_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Friday the 13th Part 2 (1981)",
+      "subgenre": "slasher",
+      "setting": "woods",
+      "blurb": "An unknown stalker kills a group of camp counselors at a training camp near Crystal Lake.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Friday_the_13th_Part_2"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Friday the 13th Part III (1982)",
+      "subgenre": "slasher",
+      "setting": "woods",
+      "blurb": "A teenage girl and her friends visit a homestead near Crystal Lake where an injured Jason Voorhees has taken refuge before another killing spree.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Friday_the_13th_Part_III"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Friday the 13th Part VII - The New Blood (1988)",
+      "subgenre": "slasher",
+      "setting": "woods",
+      "blurb": "A psychokinetic teenage girl unwittingly releases Jason from his tomb at the bottom of Crystal Lake, allowing another killing spree.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Friday_the_13th_Part_VII:_The_New_Blood"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Friday the 13th Part VIII: Jason Takes Manhattan (1989)",
+      "subgenre": "slasher",
+      "setting": "city",
+      "blurb": "Jason stalks a group of teenagers on a boat to New York City.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Friday_the_13th_Part_VIII:_Jason_Takes_Manhattan"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Friday the 13th: A New Beginning (1985)",
+      "subgenre": "slasher",
+      "setting": "institution",
+      "blurb": "A teenage Tommy Jarvis, institutionalized at a halfway house near Crystal Lake because of nightmares about Jason, faces a new wave of murders.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Friday_the_13th:_A_New_Beginning"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Friday the 13th: The Final Chapter (1984)",
+      "subgenre": "slasher",
+      "setting": "woods",
+      "blurb": "A presumed-dead Jason escapes from the morgue and returns to Crystal Lake to continue his killing spree.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Friday_the_13th:_The_Final_Chapter"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Fright Night (2011)",
+      "subgenre": "vampire",
+      "setting": "suburb",
+      "blurb": "A boy discovers that his neighbor is actually a vampire, culminating in a battle between the two.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fright_Night_(2011_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "vampire"
+      ]
+    },
+    {
+      "key": "Fright Night 2: New Blood (2013)",
+      "subgenre": "vampire",
+      "setting": "institution",
+      "blurb": "American exchange students in Romania discover that their college professor is a vampire preying on her students.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fright_Night_2:_New_Blood"
+      ],
+      "changed": true,
+      "antagonists": [
+        "vampire"
+      ]
+    },
+    {
+      "key": "Fright Night Part 2 (1988)",
+      "subgenre": "vampire",
+      "setting": "institution",
+      "blurb": "Now a college student, Charley encounters a group of vampires led by a beautiful woman seeking him out.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fright_Night_Part_2"
+      ],
+      "changed": true,
+      "antagonists": [
+        "vampire"
+      ]
+    },
+    {
+      "key": "Frogman (2024)",
+      "subgenre": "creature",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "small-town",
+      "blurb": "Twenty years after filming the mythical Frogman, an amateur filmmaker returns to Loveland, Ohio, and uncovers a horrifying secret.",
+      "sources": [
+        "https://www.rottentomatoes.com/m/frogman_2023"
+      ],
+      "changed": true
+    },
+    {
+      "key": "From Dusk Till Dawn 2: Texas Blood Money (1999)",
+      "subgenre": "vampire",
+      "setting": "road",
+      "blurb": "A released bank robber and his old gang stop at a roadside bar where vampires are waiting.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/From_Dusk_Till_Dawn_2:_Texas_Blood_Money"
+      ],
+      "changed": true,
+      "antagonists": [
+        "vampire"
+      ]
+    },
+    {
+      "key": "Ganja & Hess (1973)",
+      "subgenre": "vampire",
+      "setting": "house",
+      "blurb": "An anthropologist becomes a vampire after his assistant stabs him with a cursed dagger, and falls in love with the assistant's widow.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ganja_%26_Hess"
+      ],
+      "changed": true,
+      "antagonists": [
+        "object",
+        "vampire"
+      ]
+    },
+    {
+      "key": "Get Away (2024)",
+      "subgenre": "folk",
+      "setting": "isolated",
+      "blurb": "A family holidaying on a remote Swedish island discovers the residents may sacrifice and eat them as part of a local tradition.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Get_Away_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "cult"
+      ]
+    },
+    {
+      "key": "Ginger Snaps 2: Unleashed (2004)",
+      "subgenre": "creature",
+      "setting": "institution",
+      "blurb": "Brigitte uses monkshood to slow her werewolf transformation while a male werewolf stalks her, intending to mate.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ginger_Snaps_2:_Unleashed"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Glass (2019)",
+      "subgenre": "psychological",
+      "setting": "institution",
+      "blurb": "David Dunn and the Horde are captured and placed in a psychiatric facility with Elijah Price.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Glass_(2019_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Gone Girl (2014)",
+      "subgenre": "psychological",
+      "setting": "small-town",
+      "blurb": "A writing teacher becomes the prime suspect following the disappearance of his wife, Amy, in Missouri.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gone_Girl_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Grabbers (2012)",
+      "subgenre": "creature",
+      "setting": "water",
+      "blurb": "On a remote Irish island, police and locals discover bloodsucking tentacled aliens and learn that alcohol is toxic to them.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Grabbers"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Grave Encounters (2011)",
+      "subgenre": "found-footage",
+      "setting": "institution",
+      "blurb": "The crew of a paranormal reality TV series locks itself in a haunted psychiatric hospital to search for evidence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Grave_Encounters"
+      ],
+      "changed": true,
+      "antagonists": [
+        "ghost"
+      ]
+    },
+    {
+      "key": "Gretel & Hansel (2020)",
+      "subgenre": "folk",
+      "setting": "woods",
+      "blurb": "Two siblings become lost in the forest and stumble upon the home of a witch.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gretel_%26_Hansel"
+      ],
+      "changed": true,
+      "antagonists": [
+        "witch"
+      ]
+    },
+    {
+      "key": "Halloween (2018)",
+      "subgenre": "slasher",
+      "setting": "small-town",
+      "blurb": "A post-traumatic Laurie Strode prepares to face an escaped Michael Myers forty years after his attack.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Halloween_(2018_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Halloween (2007)",
+      "subgenre": "slasher",
+      "setting": "small-town",
+      "blurb": "Michael Myers, incarcerated after murdering his sister as a child, breaks out and stalks Laurie Strode and her friends.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Halloween_(2007_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Halloween Ends (2022)",
+      "subgenre": "slasher",
+      "setting": "small-town",
+      "blurb": "An outcast falls in love with Laurie Strode's granddaughter while a series of events includes crossing paths with Michael Myers.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Halloween_Ends"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Halloween H20: 20 Years Later (1998)",
+      "subgenre": "slasher",
+      "setting": "institution",
+      "blurb": "A post-traumatic Laurie Strode, who faked her death to hide from her brother, is found working as a school headmistress.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Halloween_H20:_20_Years_Later"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Halloween II (1981)",
+      "subgenre": "slasher",
+      "setting": "institution",
+      "blurb": "Michael Myers follows survivor Laurie Strode to the local hospital while Dr. Loomis continues his pursuit.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Halloween_II_(1981_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Halloween II (2009)",
+      "subgenre": "slasher",
+      "setting": "small-town",
+      "blurb": "Laurie Strode deals with the aftermath of the Haddonfield murders while Dr. Loomis tries to capitalize on them with a new book.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Halloween_II_(2009_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Halloween III: Season of the Witch (1982)",
+      "subgenre": "body",
+      "setting": "small-town",
+      "blurb": "A physician uncovers a mask-making company's sinister plot to use Halloween masks to kill millions of children.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Halloween_III:_Season_of_the_Witch"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Halloween: Resurrection (2002)",
+      "subgenre": "slasher",
+      "setting": "house",
+      "blurb": "College students spend the night in the Myers house for a reality show, unaware Michael Myers has returned.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Halloween:_Resurrection"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Halloween: The Curse of Michael Myers (1995)",
+      "subgenre": "slasher",
+      "setting": "small-town",
+      "blurb": "Michael Myers hunts down the infant son of his niece, driven by a cult using the ancient Celtic rune of Thorn.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Halloween:_The_Curse_of_Michael_Myers"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human",
+        "cult"
+      ]
+    },
+    {
+      "key": "Heart Eyes (2025)",
+      "subgenre": "slasher",
+      "setting": "city",
+      "blurb": "Coworkers mistaken for a couple are targeted by a serial killer who hunts couples on Valentine's Day.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Heart_Eyes"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Hell House LLC (2015)",
+      "subgenre": "found-footage",
+      "setting": "house",
+      "blurb": "A group of haunted house creators prepare for their attraction's opening, where a malfunction kills 15 tourgoers and staff.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hell_House_LLC"
+      ],
+      "changed": true,
+      "antagonists": [
+        "ghost"
+      ]
+    },
+    {
+      "key": "Hell of a Summer (2025)",
+      "subgenre": "slasher",
+      "setting": "woods",
+      "blurb": "A group of counselors at a summer camp are targeted by a mysterious, devil-masked killer.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hell_of_a_Summer"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Hellraiser (2022)",
+      "subgenre": "body",
+      "setting": "house",
+      "blurb": "A young woman recovering from addiction acquires a puzzle box that summons the Cenobites, beings who thrive on pain as pleasure.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hellraiser_(2022_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "object",
+        "demon"
+      ]
+    },
+    {
+      "key": "Hokum (2026)",
+      "subgenre": "haunting",
+      "setting": "institution",
+      "blurb": "An author travels to a hotel in the Republic of Ireland, unaware it may be haunted.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hokum_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "ghost"
+      ]
+    },
+    {
+      "key": "Holes in the Sky: The Sean Miller Story (2021)",
+      "subgenre": "found-footage",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "rural",
+      "blurb": "A documentary crew making a film about Sean Miller's 2013 alien abduction finds the shoot spiraling out of control.",
+      "sources": [
+        "https://www.rottentomatoes.com/m/holes_in_the_sky_the_sean_miller_story"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Honey Don't! (2025)",
+      "subgenre": "psychological",
+      "setting": "small-town",
+      "blurb": "A small-town private investigator delves into a series of strange deaths tied to a mysterious church.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Honey_Don%27t!"
+      ],
+      "changed": true,
+      "antagonists": [
+        "cult"
+      ]
+    },
+    {
+      "key": "Horror in the High Desert (2021)",
+      "subgenre": "found-footage",
+      "setting": "rural",
+      "blurb": "A pseudo-documentary investigates the 2017 disappearance of an amateur hiker in Nevada's High Desert.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Horror_in_the_High_Desert"
+      ],
+      "changed": true,
+      "antagonists": [
+        "unknown"
+      ]
+    },
+    {
+      "key": "Horror in the High Desert 2: Minerva (2023)",
+      "subgenre": "found-footage",
+      "antagonists": [
+        "unknown"
+      ],
+      "setting": "rural",
+      "blurb": "In 2018, a woman is found dead and another vanishes on a remote Nevada highway, linked to Gary Hinge's disappearance.",
+      "sources": [
+        "https://www.rottentomatoes.com/m/horror_in_the_high_desert_2_minerva",
+        "https://en.wikipedia.org/wiki/Horror_in_the_High_Desert"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Horror in the High Desert 3: Firewatch (2024)",
+      "subgenre": "found-footage",
+      "antagonists": [
+        "unknown"
+      ],
+      "setting": "rural",
+      "blurb": "A pseudo-documentary revisits disappearances in Nevada's high desert through friends and loved ones recalling events.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Horror_in_the_High_Desert"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Hostel: Part II (2007)",
+      "subgenre": "body",
+      "setting": "institution",
+      "blurb": "Three American art students in Rome are lured to a Slovak facility where rich clients pay to torture and kill them.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hostel:_Part_II"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "House of Wax (2005)",
+      "subgenre": "slasher",
+      "setting": "small-town",
+      "blurb": "A college friend group stranded in a ghost town are hunted by the owners of a wax museum.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/House_of_Wax_(2005_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "House of Wax (1953)",
+      "subgenre": "body",
+      "setting": "city",
+      "blurb": "A disfigured sculptor repopulates his destroyed wax museum by murdering people and using their wax-coated corpses as displays.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/House_of_Wax_(1953_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Hush (2016)",
+      "subgenre": "slasher",
+      "setting": "woods",
+      "blurb": "A deaf horror author living alone in the woods is stalked by a masked killer with a crossbow.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hush_(2016_feature_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "I Am Legend (2007)",
+      "subgenre": "zombie",
+      "setting": "city",
+      "blurb": "In a post-apocalyptic New York City, virologist Robert Neville is the last human, working on a cure while defending against nocturnal mutants.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/I_Am_Legend_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "zombie",
+        "vampire"
+      ]
+    },
+    {
+      "key": "I Know What You Did Last Summer (2025)",
+      "subgenre": "slasher",
+      "setting": "small-town",
+      "blurb": "Nearly 30 years after the Southport murders, a hook-wielding killer targets friends who covered up a fatal car crash.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer_(2025_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "I Still Know What You Did Last Summer (1998)",
+      "subgenre": "slasher",
+      "setting": "water",
+      "blurb": "Julie James wins a vacation to the Bahamas with friends, where they are targeted by a killer.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/I_Still_Know_What_You_Did_Last_Summer"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "I'll Always Know What You Did Last Summer (2006)",
+      "subgenre": "slasher",
+      "setting": "small-town",
+      "blurb": "A prank gone wrong in Broken Ridge, Colorado, leads friends to cover up a death, only to be targeted by the Fisherman.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/I%27ll_Always_Know_What_You_Did_Last_Summer"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Imaginary (2024)",
+      "subgenre": "haunting",
+      "setting": "house",
+      "blurb": "A family moves into a writer's childhood home, where her stepdaughter's teddy bear becomes a monstrous presence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Imaginary_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "object",
+        "creature"
+      ]
+    },
+    {
+      "key": "In Search of Darkness (2019)",
+      "subgenre": "psychological",
+      "setting": "unknown",
+      "blurb": "A documentary exploring the development and lasting impact of the horror genre during the 1980s, through interviews with horror icons.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/In_Search_of_Darkness"
+      ],
+      "changed": true,
+      "antagonists": [
+        "unknown"
+      ]
+    },
+    {
+      "key": "In Search of Darkness: 1990-1994 (2024)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "unknown"
+      ],
+      "setting": "unknown",
+      "blurb": "A documentary survey of horror films from 1990 to 1994 through interviews with actors, directors and effects artists.",
+      "sources": [
+        "https://www.rottentomatoes.com/m/in_search_of_darkness"
+      ],
+      "changed": true
+    },
+    {
+      "key": "In Search of Darkness: 1995-1999 (2025)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "unknown"
+      ],
+      "setting": "unknown",
+      "blurb": "A documentary survey of horror films from 1995 to 1999 through interviews with actors, directors and effects artists.",
+      "sources": [
+        "https://www.rottentomatoes.com/m/in_search_of_darkness"
+      ],
+      "changed": true
+    },
+    {
+      "key": "In Search of Darkness: Part II (2020)",
+      "subgenre": "psychological",
+      "setting": "unknown",
+      "blurb": "A documentary about obscure and straight-to-video horror films of the 1980s, built from over four hours of new interviews.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/In_Search_of_Darkness:_Part_II"
+      ],
+      "changed": true,
+      "antagonists": [
+        "unknown"
+      ]
+    },
+    {
+      "key": "In Search of Darkness: Part III (2022)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "unknown"
+      ],
+      "setting": "unknown",
+      "blurb": "Horror icons and experts share insider tales from video store horror shelves in this documentary.",
+      "sources": [
+        "https://www.rottentomatoes.com/m/in_search_of_darkness_part_iii"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Invasion of the Body Snatchers (1978)",
+      "subgenre": "body",
+      "setting": "city",
+      "blurb": "A San Francisco health inspector and his colleague discover that humans are being replaced by alien duplicates devoid of empathy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Invasion_of_the_Body_Snatchers_(1978_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "It Lives Inside (2023)",
+      "subgenre": "folk",
+      "setting": "suburb",
+      "blurb": "An Indian-American teen unleashes an ancient demon that feeds on loneliness and targets her best friend and then herself.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/It_Lives_Inside"
+      ],
+      "changed": true,
+      "antagonists": [
+        "demon"
+      ]
+    },
+    {
+      "key": "It's a Wonderful Knife (2023)",
+      "subgenre": "slasher",
+      "setting": "small-town",
+      "blurb": "In a Christmas-town twist, Winnie discovers how many deaths she prevented after a killer's rampage changes her town.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Knife"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Jack Frost (1997)",
+      "subgenre": "creature",
+      "setting": "small-town",
+      "blurb": "A serial killer exposed to chemicals fuses with snow and becomes a killer snowman terrorizing the town of Snowmonton.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jack_Frost_(1997_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human",
+        "creature"
+      ]
+    },
+    {
+      "key": "Jason Goes to Hell: The Final Friday (1993)",
+      "subgenre": "slasher",
+      "setting": "small-town",
+      "blurb": "The ghost of Jason possesses people in order to continue his killing spree, as his family tries to stop him.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jason_Goes_to_Hell:_The_Final_Friday"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human",
+        "ghost"
+      ]
+    },
+    {
+      "key": "Jason Lives - Friday the 13th Part VI (1986)",
+      "subgenre": "slasher",
+      "setting": "woods",
+      "blurb": "Tommy Jarvis accidentally resurrects Jason Voorhees while attempting to destroy his body, unleashing another killing spree.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Friday_the_13th_Part_VI:_Jason_Lives"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Jason X (2001)",
+      "subgenre": "slasher",
+      "setting": "space",
+      "blurb": "Jason, cryogenically frozen for over 400 years, awakens on a spaceship and kills the students who found him.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jason_X"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Jeepers Creepers (2001)",
+      "subgenre": "creature",
+      "setting": "road",
+      "blurb": "Siblings driving home for spring break encounter a truck driver who is actually the Creeper, a creature that feeds on human bodies.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jeepers_Creepers_(2001_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Jeepers Creepers 2 (2003)",
+      "subgenre": "creature",
+      "setting": "road",
+      "blurb": "The Creeper, a demonic creature, pursues a school bus filled with high-school students.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jeepers_Creepers_2"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature",
+        "demon"
+      ]
+    },
+    {
+      "key": "Jennifer's Body (2009)",
+      "subgenre": "possession",
+      "setting": "institution",
+      "blurb": "A demonically possessed high school student kills and devours her male classmates while her best friend tries to end the spree.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jennifer%27s_Body"
+      ],
+      "changed": true,
+      "antagonists": [
+        "demon",
+        "human"
+      ]
+    },
+    {
+      "key": "Jigsaw (2017)",
+      "subgenre": "psychological",
+      "setting": "rural",
+      "blurb": "A group of people are forced into deadly games inside a barn while police investigate murders matching the late Jigsaw Killer.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jigsaw_(2017_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Kill (2024)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "road",
+      "blurb": "An Indian action thriller inspired by a train robbery experienced by its director in 1995.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kill_(film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Know Fear (2022)",
+      "subgenre": "possession",
+      "antagonists": [
+        "demon",
+        "object"
+      ],
+      "setting": "house",
+      "blurb": "An occult book in the family home unleashes demonic possession and a ritual forcing each member to confront a demon.",
+      "sources": [
+        "https://www.rottentomatoes.com/m/know_fear"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Krisha (2016)",
+      "subgenre": "psychological",
+      "setting": "house",
+      "blurb": "A troubled woman with a history of addiction struggles to reconnect with her estranged family over Thanksgiving.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Krisha"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Lake Mungo (2009)",
+      "subgenre": "found-footage",
+      "setting": "house",
+      "blurb": "A family tries to come to terms with their daughter's drowning and the potentially supernatural events that follow.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lake_Mungo_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "ghost"
+      ]
+    },
+    {
+      "key": "Last Night at Terrace Lanes (2024)",
+      "subgenre": "slasher",
+      "antagonists": [
+        "cult",
+        "human"
+      ],
+      "setting": "city",
+      "blurb": "A bloodthirsty cult invades a bowling alley on its final night, forcing a high schooler and her survivalist dad to fight back.",
+      "sources": [
+        "https://www.rottentomatoes.com/m/last_night_at_terrace_lanes"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Leave the World Behind (2023)",
+      "subgenre": "psychological",
+      "setting": "house",
+      "blurb": "Two families attempt to make sense of a gradual breakdown in technology that points to a potential cataclysm.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leave_the_World_Behind_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "unknown"
+      ]
+    },
+    {
+      "key": "Leprechaun (1993)",
+      "subgenre": "folk",
+      "setting": "house",
+      "blurb": "A vengeful leprechaun hunts a family he believes stole his pot of gold.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leprechaun_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Leprechaun 2 (1994)",
+      "subgenre": "folk",
+      "setting": "city",
+      "blurb": "A leprechaun hunts for a bride and for his gold-hoarding impulses.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leprechaun_2"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Leprechaun 3 (1995)",
+      "subgenre": "folk",
+      "setting": "city",
+      "blurb": "The leprechaun begins a killing spree in Las Vegas.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leprechaun_3"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Leprechaun 4: In Space (1997)",
+      "subgenre": "folk",
+      "setting": "space",
+      "blurb": "The leprechaun terrorizes a Marine crew aboard a spaceship while hunting a princess he intends to wed.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leprechaun_4:_In_Space"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Leprechaun in the Hood (2000)",
+      "subgenre": "folk",
+      "setting": "city",
+      "blurb": "Wannabe rap artists in Los Angeles free a leprechaun from a medallion's spell and face his pursuit of a stolen gold flute.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leprechaun_in_the_Hood"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Leprechaun Returns (2018)",
+      "subgenre": "folk",
+      "setting": "house",
+      "blurb": "Sorority sisters greenifying an old house at Devil's Lake unleash a leprechaun from a well.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leprechaun_Returns"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Leprechaun: Back 2 tha Hood (2003)",
+      "subgenre": "folk",
+      "setting": "city",
+      "blurb": "The leprechaun rampages through an urban area, killing anyone in his path while hunting youths who stole his gold.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leprechaun:_Back_2_tha_Hood"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Let's Scare Jessica to Death (1971)",
+      "subgenre": "vampire",
+      "setting": "house",
+      "blurb": "A psychologically fragile woman believes the mysterious young woman she let into her home may be a vampire.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Let%27s_Scare_Jessica_to_Death"
+      ],
+      "changed": true,
+      "antagonists": [
+        "vampire"
+      ]
+    },
+    {
+      "key": "Leviticus (2026)",
+      "subgenre": "psychological",
+      "setting": "institution",
+      "blurb": "Two teenagers forced through a supernatural conversion therapy ritual are tormented by an entity that shapeshifts into the person they desire.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leviticus_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "demon",
+        "human"
+      ]
+    },
+    {
+      "key": "Lisa Frankenstein (2024)",
+      "subgenre": "creature",
+      "setting": "house",
+      "blurb": "A misunderstood teen girl meets and develops a relationship with a reanimated Victorian-era corpse.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lisa_Frankenstein"
+      ],
+      "changed": true,
+      "antagonists": [
+        "unknown"
+      ]
+    },
+    {
+      "key": "Little Shop of Horrors (1986)",
+      "subgenre": "creature",
+      "setting": "city",
+      "blurb": "A timid flower shop worker in New York's Skid Row discovers his unusual plant, Audrey II, has a taste for blood.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Little_Shop_of_Horrors_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Love Lies Bleeding (2024)",
+      "subgenre": "psychological",
+      "setting": "small-town",
+      "blurb": "Set in 1989, a reclusive gym manager and an ambitious bodybuilder are drawn into her father's web of violence and cover-ups.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Love_Lies_Bleeding_(2024_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "M3GAN 2.0 (2025)",
+      "subgenre": "creature",
+      "setting": "city",
+      "blurb": "M3GAN is rebuilt to combat a humanoid military robot built with her technology that is attempting an AI takeover.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/M3GAN_2.0"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature",
+        "human"
+      ]
+    },
+    {
+      "key": "Malevolent (2018)",
+      "subgenre": "haunting",
+      "setting": "house",
+      "blurb": "A brother-sister team of scam artists faking paranormal encounters at a country house get more than they bargained for.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Malevolent_(2018_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "ghost"
+      ]
+    },
+    {
+      "key": "Malum (2023)",
+      "subgenre": "haunting",
+      "setting": "institution",
+      "blurb": "A rookie cop experiences paranormal occurrences at a decommissioned police station where she's working the final shift.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Malum_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "ghost"
+      ]
+    },
+    {
+      "key": "Man Vs. (2015)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "unknown"
+      ],
+      "setting": "woods",
+      "blurb": "A survival-show host filming alone in a remote forest is awakened by a crash and realizes he is not alone.",
+      "sources": [
+        "https://www.rottentomatoes.com/m/man_vs"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Mārama (2026)",
+      "subgenre": "haunting",
+      "setting": "house",
+      "blurb": "A young Māori woman travels to a Yorkshire manor to learn about her deceased parents and finds a ghostly reflection and ancestral secrets.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/M%C4%81rama_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "ghost"
+      ]
+    },
+    {
+      "key": "Meg 2: The Trench (2023)",
+      "subgenre": "creature",
+      "setting": "water",
+      "blurb": "Scientists must outrun and outswim megalodons when a malevolent mining operation threatens their mission.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Meg_2:_The_Trench"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature",
+        "human"
+      ]
+    },
+    {
+      "key": "Megaboa (2021)",
+      "subgenre": "creature",
+      "antagonists": [
+        "animal"
+      ],
+      "setting": "woods",
+      "blurb": "College students on a trip to Colombia encounter a sixty-foot boa constrictor hungry for blood.",
+      "sources": [
+        "https://www.rottentomatoes.com/m/megaboa"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Mermaid (2026)",
+      "subgenre": "creature",
+      "setting": "water",
+      "blurb": "A troubled Florida man discovers an injured mermaid and attempts to protect her.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mermaid_(2025_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "unknown"
+      ]
+    },
+    {
+      "key": "Mimic (1997)",
+      "subgenre": "creature",
+      "setting": "city",
+      "blurb": "A genetically modified insect designed to fight a cockroach infestation rapidly evolves and begins hunting humans.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mimic_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Mimic 2 (2001)",
+      "subgenre": "creature",
+      "setting": "institution",
+      "blurb": "An intelligent mutant insect with the face of its previous victim stalks an entomologist and her students, trapping them in a school.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mimic_2"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Mimic 3: Sentinel (2003)",
+      "subgenre": "creature",
+      "setting": "house",
+      "blurb": "A homebound photographer spying from his window notices neighbors disappearing and suspects a sinister force at work.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mimic_3:_Sentinel"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Monkey’s Magic Merry Go Round (2026)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "unknown"
+      ],
+      "setting": "institution",
+      "blurb": "A host of a children's series realizes his own past is missing as the playful world of puppets fractures into something darker.",
+      "sources": [
+        "https://www.rottentomatoes.com/m/monkeys_magic_merry_go_round",
+        "https://en.wikipedia.org/wiki/Monkey%27s_Magic_Merry_Go_Round"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Monster House (2006)",
+      "subgenre": "haunting",
+      "setting": "suburb",
+      "blurb": "A suburban neighborhood is terrorized by a sentient haunted house during Halloween.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Monster_House_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "ghost"
+      ]
+    },
+    {
+      "key": "Mother Mary (2026)",
+      "subgenre": "psychological",
+      "setting": "city",
+      "blurb": "A pop star's reunion with her former costume designer forces her to confront her past.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mother_Mary_(2026_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Nightbreed (1990)",
+      "subgenre": "creature",
+      "setting": "isolated",
+      "blurb": "An unstable mental patient finds refuge in an abandoned cemetery among a tribe of monsters and outcasts hiding from humanity.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nightbreed"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "No Way Up (2024)",
+      "subgenre": "creature",
+      "setting": "water",
+      "blurb": "After a plane crashes into the Pacific, survivors trapped in a sinking fuselage are attacked by tiger sharks.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/No_Way_Up"
+      ],
+      "changed": true,
+      "antagonists": [
+        "animal"
+      ]
+    },
+    {
+      "key": "Over Your Dead Body (2026)",
+      "subgenre": "psychological",
+      "setting": "cabin",
+      "blurb": "A struggling director and his wife travel to a lakeside cabin, where each plots to murder the other.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Over_Your_Dead_Body_(2026_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Pandorum (2009)",
+      "subgenre": "psychological",
+      "setting": "space",
+      "blurb": "Two crew members awaken aboard an interstellar ark with amnesia, discovering a threat that turns the ship into a nightmare.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pandorum"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Parallel (2018)",
+      "subgenre": "psychological",
+      "setting": "house",
+      "blurb": "Friends discover a hidden mirror that acts as a portal to a parallel world, where an exact duplicate of a neighbor waits.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Parallel_(2018_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "object",
+        "human"
+      ]
+    },
+    {
+      "key": "Paranormal Activity: The Ghost Dimension (2015)",
+      "subgenre": "found-footage",
+      "setting": "house",
+      "blurb": "A family finds old videotapes and a camera that reveal their daughter's imaginary friend Tobi to be a demonic presence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Paranormal_Activity:_The_Ghost_Dimension"
+      ],
+      "changed": true,
+      "antagonists": [
+        "demon"
+      ]
+    },
+    {
+      "key": "Pet Sematary II (1992)",
+      "subgenre": "zombie",
+      "setting": "small-town",
+      "blurb": "A veterinarian and his son move to Ludlow, Maine, where a secret burial at a pet cemetery starts a chain of terrifying events.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pet_Sematary_Two"
+      ],
+      "changed": true,
+      "antagonists": [
+        "zombie"
+      ]
+    },
+    {
+      "key": "Phantom of the Opera (1943)",
+      "subgenre": "haunting",
+      "setting": "institution",
+      "blurb": "A disfigured composer haunts an opera house and becomes obsessed with a young singer.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Phantom_of_the_Opera_(1943_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Piranhaconda (2012)",
+      "subgenre": "creature",
+      "setting": "isolated",
+      "blurb": "On a Hawaiian island, a film crew and criminals are attacked by gigantic piranha-anaconda hybrids.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Piranhaconda"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature",
+        "human"
+      ]
+    },
+    {
+      "key": "Possession (1981)",
+      "subgenre": "psychological",
+      "setting": "apartment",
+      "blurb": "A spy returns to West Berlin to find his wife wants a divorce and is behaving ever more disturbingly.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Possession_(1981_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "unknown"
+      ]
+    },
+    {
+      "key": "Presence (2025)",
+      "subgenre": "haunting",
+      "setting": "house",
+      "blurb": "A family moves into a new house where a mysterious presence haunts the place.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Presence_(2024_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "ghost"
+      ]
+    },
+    {
+      "key": "Pride and Prejudice and Zombies (2016)",
+      "subgenre": "zombie",
+      "setting": "small-town",
+      "blurb": "The Bennet sisters navigate romance and society while fighting off zombies in Regency England.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pride_and_Prejudice_and_Zombies_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "zombie"
+      ]
+    },
+    {
+      "key": "Primetime (2026)",
+      "subgenre": "psychological",
+      "setting": "institution",
+      "blurb": "A dramatization of the making of To Catch a Predator, following host Chris Hansen and vigilantes running sting operations.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Primetime_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Primitive War (2025)",
+      "subgenre": "creature",
+      "setting": "woods",
+      "blurb": "In a Vietnam jungle valley in 1968, a reconnaissance unit on a rescue mission is attacked by de-extinct dinosaurs.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Primitive_War"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Prometheus (2012)",
+      "subgenre": "cosmic",
+      "setting": "space",
+      "blurb": "The crew of the spaceship Prometheus follows an ancient star map to a distant world, where they find a threat to humanity.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Prometheus_(2012_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature"
+      ]
+    },
+    {
+      "key": "Promising Young Woman (2020)",
+      "subgenre": "psychological",
+      "setting": "city",
+      "blurb": "A woman fakes intoxication to entrap men who take advantage of drunk women.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Promising_Young_Woman"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Rear Window (1954)",
+      "subgenre": "psychological",
+      "setting": "apartment",
+      "blurb": "A photographer confined to his apartment spies on his neighbors and begins to suspect one has committed a murder.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rear_Window"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Red Riding Hood (2011)",
+      "subgenre": "creature",
+      "setting": "small-town",
+      "blurb": "In the village of Daggerhorn, Valerie's sister is killed by a werewolf and a witch hunter arrives to root out its identity.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Red_Riding_Hood_(2011_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "creature",
+        "human"
+      ]
+    },
+    {
+      "key": "Renfield (2023)",
+      "subgenre": "vampire",
+      "setting": "city",
+      "blurb": "After decades as a groveling servant for Count Dracula, Renfield seeks a new purpose in life.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Renfield_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "vampire"
+      ]
+    },
+    {
+      "key": "Resident Evil (2002)",
+      "subgenre": "zombie",
+      "setting": "institution",
+      "blurb": "A stolen T-virus seals an Umbrella research facility beneath Raccoon City, where a team and an amnesiac Alice confront the infected.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Resident_Evil_(2002_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "zombie",
+        "human"
+      ]
+    },
+    {
+      "key": "Resident Evil: Afterlife (2010)",
+      "subgenre": "zombie",
+      "setting": "city",
+      "blurb": "Alice battles the sinister Umbrella Corporation while searching for survivors in a post-apocalyptic world.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Resident_Evil:_Afterlife"
+      ],
+      "changed": true,
+      "antagonists": [
+        "zombie",
+        "human"
+      ]
+    },
+    {
+      "key": "Resident Evil: Apocalypse (2004)",
+      "subgenre": "zombie",
+      "setting": "city",
+      "blurb": "Alice joins Jill Valentine and Carlos Olivera as Raccoon City is overrun by the infected and sealed off by Umbrella.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Resident_Evil:_Apocalypse"
+      ],
+      "changed": true,
+      "antagonists": [
+        "zombie",
+        "human"
+      ]
+    },
+    {
+      "key": "Resident Evil: Extinction (2007)",
+      "subgenre": "zombie",
+      "setting": "rural",
+      "blurb": "Alice and a group of Raccoon City survivors travel across the Mojave desert wilderness to Alaska to escape a zombie apocalypse.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Resident_Evil:_Extinction"
+      ],
+      "changed": true,
+      "antagonists": [
+        "zombie"
+      ]
+    },
+    {
+      "key": "Resident Evil: Retribution (2012)",
+      "subgenre": "zombie",
+      "setting": "institution",
+      "blurb": "Alice is captured by Umbrella and must escape an underwater facility where the T-virus is tested.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Resident_Evil:_Retribution"
+      ],
+      "changed": true,
+      "antagonists": [
+        "zombie",
+        "human"
+      ]
+    },
+    {
+      "key": "Resident Evil: The Final Chapter (2016)",
+      "subgenre": "zombie",
+      "setting": "institution",
+      "blurb": "Alice and her allies are betrayed by Albert Wesker, who gathers Umbrella's full force for a final strike.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Resident_Evil:_The_Final_Chapter"
+      ],
+      "changed": true,
+      "antagonists": [
+        "zombie",
+        "human"
+      ]
+    },
+    {
+      "key": "Resolution (2013)",
+      "subgenre": "psychological",
+      "setting": "cabin",
+      "blurb": "A graphic designer travels to a remote cabin to save his drug-addicted best friend and finds something more unsettling.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Resolution_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "unknown"
+      ]
+    },
+    {
+      "key": "Return to Silent Hill (2026)",
+      "subgenre": "psychological",
+      "setting": "small-town",
+      "blurb": "James Sunderland answers a letter calling him back to Silent Hill in search of his lost love, only to find terrifying figures.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Return_to_Silent_Hill"
+      ],
+      "changed": true,
+      "antagonists": [
+        "ghost"
+      ]
+    },
+    {
+      "key": "Rings (2017)",
+      "subgenre": "haunting",
+      "setting": "city",
+      "blurb": "A young woman finds herself on the receiving end of a curse that threatens to take her life in seven days.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rings_(2017_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "ghost"
+      ]
+    },
+    {
+      "key": "Rogue (2007)",
+      "subgenre": "creature",
+      "setting": "water",
+      "blurb": "A group of tourists in Australia fall prey to a seven-metre saltwater crocodile.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rogue_(2007_film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "animal"
+      ]
+    },
+    {
+      "key": "Saint Maud (2020)",
+      "subgenre": "psychological",
+      "setting": "house",
+      "blurb": "A newly converted religious private carer becomes dangerously fixated with saving the soul of her patient.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Saint_Maud"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Salem's Lot (2024)",
+      "subgenre": "vampire",
+      "setting": "small-town",
+      "blurb": "A writer returns to his hometown of Jerusalem's Lot in search of inspiration and discovers a vampire's presence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/%27Salem%27s_Lot_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "vampire"
+      ]
+    },
+    {
+      "key": "Saltburn (2023)",
+      "subgenre": "psychological",
+      "setting": "house",
+      "blurb": "An Oxford student becomes fixated on an aristocratic classmate and is invited to spend the summer at his family's estate.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Saltburn_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Santa's Slay (2005)",
+      "subgenre": "slasher",
+      "setting": "suburb",
+      "blurb": "After losing a bet with an angel, Santa Claus reverts to his demonic self and goes on a killing spree.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Santa%27s_Slay"
+      ],
+      "changed": true,
+      "antagonists": [
+        "demon"
+      ]
+    },
+    {
+      "key": "Saw 3D (2010)",
+      "subgenre": "psychological",
+      "setting": "institution",
+      "blurb": "A man who falsely claimed to be a Jigsaw survivor is forced into a real game where he must save his wife.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Saw_3D"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Saw III (2006)",
+      "subgenre": "psychological",
+      "setting": "institution",
+      "blurb": "Jigsaw puts a man whose son was killed by a drunk driver through a series of tests of forgiveness.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Saw_III"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Saw IV (2007)",
+      "subgenre": "psychological",
+      "setting": "institution",
+      "blurb": "After John Kramer's death, investigators follow recordings and clues he left behind toward his final game.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Saw_IV"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Saw V (2008)",
+      "subgenre": "psychological",
+      "setting": "institution",
+      "blurb": "An FBI agent investigating the Jigsaw murders realizes they are part of a larger plot as Hoffman becomes the new Jigsaw.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Saw_V"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Saw VI (2009)",
+      "subgenre": "psychological",
+      "setting": "institution",
+      "blurb": "An insurance executive must complete a series of deadly tests as Hoffman continues Jigsaw's legacy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Saw_VI"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Saw X (2023)",
+      "subgenre": "psychological",
+      "setting": "institution",
+      "blurb": "John Kramer travels to Mexico for experimental cancer surgery, only to discover the operation is a fake and take revenge.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Saw_X"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Scary Stories to Tell in the Dark (2019)",
+      "subgenre": "haunting",
+      "setting": "small-town",
+      "blurb": "In 1968 Pennsylvania, teens find a book of horror stories by a girl accused of witchcraft whose tales begin coming true.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Scary_Stories_to_Tell_in_the_Dark_(film)"
+      ],
+      "changed": true,
+      "antagonists": [
+        "object",
+        "ghost"
+      ]
+    },
+    {
+      "key": "Scream 2 (1997)",
+      "subgenre": "slasher",
+      "setting": "institution",
+      "blurb": "Sidney Prescott and other Woodsboro survivors at Windsor College are targeted by a copycat using the Ghostface identity.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Scream_2"
+      ],
+      "changed": true,
+      "antagonists": [
+        "human"
+      ]
+    },
+    {
+      "key": "Scream 3 (2000)",
+      "subgenre": "slasher",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "city",
+      "blurb": "Sidney Prescott is drawn out of isolation to Hollywood, where a new Ghostface kills the cast of a film within a film.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Scream_3"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Scream 7 (2026)",
+      "subgenre": "slasher",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "small-town",
+      "blurb": "Sidney Prescott's daughter Tatum is targeted by a new Ghostface killer.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Scream_7"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Scream, Queen! My Nightmare on Elm Street (2019)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "unknown"
+      ],
+      "setting": "unknown",
+      "blurb": "Actor Mark Patton recounts being a closeted gay man while starring in A Nightmare on Elm Street 2.",
+      "sources": [
+        "https://www.rottentomatoes.com/m/scream_queen_my_nightmare_on_elm_street"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Sea Fever (2020)",
+      "subgenre": "body",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "water",
+      "blurb": "The crew of a marooned fishing trawler are threatened by a parasitic infection.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sea_Fever"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Self Reliance (2024)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "city",
+      "blurb": "A man is given the chance to join a life-or-death reality game show with a million-dollar prize.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Self_Reliance_(film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Shadow of the Vampire (2000)",
+      "subgenre": "vampire",
+      "antagonists": [
+        "vampire"
+      ],
+      "setting": "institution",
+      "blurb": "A fictional account of the making of Nosferatu, in which the actor playing Count Orlok may be a real vampire.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shadow_of_the_Vampire"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Sick (2022)",
+      "subgenre": "slasher",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "cabin",
+      "blurb": "Two friends quarantined at a lake house are hunted by a mysterious killer.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sick_(2022_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Silent Hill (2006)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "ghost"
+      ],
+      "setting": "small-town",
+      "blurb": "A mother searches for her missing daughter in the eerie town of Silent Hill, uncovering dark secrets and dangerous forces.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Silent_Hill_(film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Sinister 2 (2015)",
+      "subgenre": "haunting",
+      "antagonists": [
+        "demon",
+        "ghost"
+      ],
+      "setting": "house",
+      "blurb": "A former deputy tries to end a malevolent deity's curse while a boy is tormented by victims in his house.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sinister_2"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Slice (2018)",
+      "subgenre": "haunting",
+      "antagonists": [
+        "ghost"
+      ],
+      "setting": "small-town",
+      "blurb": "The murders of several pizza deliverymen in the Ghost Town neighborhood of Kingfisher draw townspeople into solving the crimes.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Slice_(2018_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Species (1995)",
+      "subgenre": "creature",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "city",
+      "blurb": "Scientists and government agents track a seductive extraterrestrial-human hybrid before she mates with a human male.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Species_(film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Species II (1998)",
+      "subgenre": "creature",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "space",
+      "blurb": "An astronaut returns from Mars infected by an extraterrestrial organism, causing deaths on his return.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Species_II"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Species III (2004)",
+      "subgenre": "creature",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "institution",
+      "blurb": "A scientist raises Eve's newborn alien hybrid as his daughter while a grown hybrid hunts them.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Species_III"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Species: The Awakening (2007)",
+      "subgenre": "creature",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "city",
+      "blurb": "A college professor who is a human-alien hybrid transforms and kills people, prompting her uncle to flee with her to Mexico.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Species_%E2%80%93_The_Awakening"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Spiders (2000)",
+      "subgenre": "creature",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "institution",
+      "blurb": "A journalist investigates a top-secret government facility where an experiment with spiders goes wrong.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Spiders_(film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Spiral: From the Book of Saw (2021)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "institution",
+      "blurb": "Police try to stop a Jigsaw copycat killer who targets corrupt officers with elaborate traps.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Spiral_(2021_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Spontaneous (2020)",
+      "subgenre": "body",
+      "antagonists": [
+        "unknown"
+      ],
+      "setting": "institution",
+      "blurb": "High school students begin exploding inexplicably, leaving their classmates and police searching for answers.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Spontaneous_(film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Starve Acre (2024)",
+      "subgenre": "folk",
+      "antagonists": [
+        "unknown"
+      ],
+      "setting": "isolated",
+      "blurb": "On an isolated farm on the moors, a couple's son hears whistling from someone called Jack Grey before tragedy strikes.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Starve_Acre"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Sting (2024)",
+      "subgenre": "creature",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "house",
+      "blurb": "A young girl secretly raises a spider as a pet, which grows into a giant monster.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sting_(film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Stoker (2013)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "house",
+      "blurb": "After her father's death, a girl's charismatic uncle moves into the family estate, becoming a disturbing presence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stoker_(film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Strange Darling (2024)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "rural",
+      "blurb": "Set in rural Oregon, a one-night stand between a man and a woman devolves into a cat-and-mouse game of murder.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Strange_Darling"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Strange Days (1995)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "city",
+      "blurb": "A black marketeer of recorded-memory devices and his bodyguard are drawn into a crime in dystopian 1999 Los Angeles.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Strange_Days_(film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Suitable Flesh (2023)",
+      "subgenre": "possession",
+      "antagonists": [
+        "demon",
+        "human"
+      ],
+      "setting": "institution",
+      "blurb": "A psychiatrist becomes possessed by the spirit of a patient's father, who seeks to transfer into a new body.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Suitable_Flesh"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Survival of the Dead (2010)",
+      "subgenre": "zombie",
+      "antagonists": [
+        "zombie",
+        "human"
+      ],
+      "setting": "isolated",
+      "blurb": "Two feuding Irish families on Plum Island clash over how to deal with the undead during a zombie outbreak.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Survival_of_the_Dead"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Synchronic (2020)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "city",
+      "blurb": "Two New Orleans paramedics investigate deaths linked to a designer drug that sends users backward through time.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Synchronic_(film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Tales from the Crypt: Demon Knight (1995)",
+      "subgenre": "possession",
+      "antagonists": [
+        "demon",
+        "human"
+      ],
+      "setting": "isolated",
+      "blurb": "In a converted church boarding house in New Mexico, residents hold off a demon and the townspeople it has possessed.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Demon_Knight"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Thanksgiving (2023)",
+      "subgenre": "slasher",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "small-town",
+      "blurb": "A small Massachusetts town is terrorized by a killer in a John Carver mask a year after a Black Friday riot.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thanksgiving_(2023_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Adventures of Ichabod and Mr. Toad (1949)",
+      "subgenre": "haunting",
+      "antagonists": [
+        "ghost"
+      ],
+      "setting": "rural",
+      "blurb": "An animated anthology whose second segment adapts The Legend of Sleepy Hollow, with Ichabod facing the Headless Horseman.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Adventures_of_Ichabod_and_Mr._Toad"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Babysitter (2017)",
+      "subgenre": "slasher",
+      "antagonists": [
+        "cult",
+        "human"
+      ],
+      "setting": "house",
+      "blurb": "A lonely 12-year-old discovers his babysitter is part of a satanic cult that wants to kill him.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Babysitter_(2017_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Babysitter: Killer Queen (2020)",
+      "subgenre": "slasher",
+      "antagonists": [
+        "cult",
+        "demon"
+      ],
+      "setting": "house",
+      "blurb": "Two years after the first film, Cole is hunted by demonic enemies, both old and new.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Babysitter:_Killer_Queen"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Bad Shepherd (2024)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "woods",
+      "blurb": "A hunting trip turns deadly when friends kill a stranger with a bag of cash and its owner begins a relentless pursuit.",
+      "sources": [
+        "https://www.rottentomatoes.com/m/the_bad_shepherd"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Belko Experiment (2017)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "institution",
+      "blurb": "Eighty employees locked in their Bogotá office building are told to kill each other or be killed.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Belko_Experiment"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Blackcoat's Daughter (2017)",
+      "subgenre": "possession",
+      "antagonists": [
+        "demon"
+      ],
+      "setting": "institution",
+      "blurb": "Two girls left behind at a Catholic boarding school over break face a demonic presence and their classmates' disappearance.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Blackcoat%27s_Daughter"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Blackening (2023)",
+      "subgenre": "slasher",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "cabin",
+      "blurb": "A group of Black friends are targeted by a masked killer while staying at a cabin in the woods on Juneteenth.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Blackening_(film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Cloverfield Paradox (2018)",
+      "subgenre": "cosmic",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "space",
+      "blurb": "Astronauts testing a particle accelerator aboard a space station open a rift that brings a monstrous threat aboard.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Cloverfield_Paradox"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Conjuring: Last Rites (2025)",
+      "subgenre": "haunting",
+      "antagonists": [
+        "demon",
+        "ghost",
+        "object"
+      ],
+      "setting": "house",
+      "blurb": "Ed and Lorraine Warren investigate the Smurl haunting, centered on an antique mirror passed to a teenage daughter.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Conjuring:_Last_Rites"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Covenant (2006)",
+      "subgenre": "folk",
+      "antagonists": [
+        "witch"
+      ],
+      "setting": "small-town",
+      "blurb": "Four teenage warlocks descended from colonial witch families face a threat as their powers grow and a student is found dead.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Covenant_(2006_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Craft: Legacy (2020)",
+      "subgenre": "folk",
+      "antagonists": [
+        "witch"
+      ],
+      "setting": "institution",
+      "blurb": "Four teenage girls form a witchcraft coven at high school, where their magic begins to have dangerous consequences.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Craft:_Legacy"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Crow (2024)",
+      "subgenre": "haunting",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "city",
+      "blurb": "Eric is resurrected to avenge the deaths of himself and his girlfriend.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Crow_(2024_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Curse of La Llorona (2019)",
+      "subgenre": "haunting",
+      "antagonists": [
+        "ghost"
+      ],
+      "setting": "house",
+      "blurb": "A mother in 1973 Los Angeles must save her children from a malevolent spirit trying to steal them.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Curse_of_La_Llorona"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Deliverance (2024)",
+      "subgenre": "possession",
+      "antagonists": [
+        "demon"
+      ],
+      "setting": "house",
+      "blurb": "A Pittsburgh family moves into a new home where demonic events convince them the house is a gateway to Hell.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Deliverance_(film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Empty Man (2020)",
+      "subgenre": "folk",
+      "antagonists": [
+        "cult",
+        "demon"
+      ],
+      "setting": "small-town",
+      "blurb": "An ex-cop investigating a missing girl discovers a secret cult and a malevolent entity behind it.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Empty_Man_(film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Evil Dead (1983)",
+      "subgenre": "possession",
+      "antagonists": [
+        "demon",
+        "object"
+      ],
+      "setting": "cabin",
+      "blurb": "College students vacationing in an isolated cabin find an audio tape that releases demonic entities and possesses the group.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Evil_Dead"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Final Destination (2009)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "unknown"
+      ],
+      "setting": "city",
+      "blurb": "After escaping a deadly stock car race accident, a group of people are stalked and killed by Death one by one.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Final_Destination"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The First Purge (2018)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "city",
+      "blurb": "The origins of the Purge: a twelve-hour period of decriminalized crime is tested on Staten Island.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_First_Purge"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Forever Purge (2021)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "road",
+      "blurb": "After the 2049 Purge ends, an insurrectionist movement continues killing nationwide and a group flees the United States.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Forever_Purge"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Fourth Kind (2009)",
+      "subgenre": "found-footage",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "isolated",
+      "blurb": "A pseudodocumentary about a psychologist in Nome, Alaska, using hypnosis to uncover patients' memories of alien abduction.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Fourth_Kind"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Handmaiden (2016)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "house",
+      "blurb": "A Korean girl hired as handmaiden to a Japanese heiress on a secluded estate becomes entangled in a scheme to steal her fortune.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Handmaiden"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Happening (2008)",
+      "subgenre": "cosmic",
+      "antagonists": [
+        "unknown"
+      ],
+      "setting": "suburb",
+      "blurb": "An inexplicable natural disaster causes mass suicides across the northeastern United States.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Happening_(2008_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Hitcher (2007)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "road",
+      "blurb": "A couple driving across New Mexico pick up a hitchhiker who becomes violently hostile.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Hitcher_(2007_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Invitation (2022)",
+      "subgenre": "vampire",
+      "antagonists": [
+        "vampire",
+        "human"
+      ],
+      "setting": "house",
+      "blurb": "A woman meets long-lost family members after her mother's death and discovers the dark secrets they carry.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Invitation_(2022_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Jester (2023)",
+      "subgenre": "slasher",
+      "antagonists": [
+        "human",
+        "demon"
+      ],
+      "setting": "small-town",
+      "blurb": "Two estranged sisters are stalked by a malevolent being known as The Jester on Halloween night in a small town.",
+      "sources": [
+        "https://www.rottentomatoes.com/m/the_jester_2023",
+        "https://en.wikipedia.org/wiki/The_Jester_(2023_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Legend of La Llorona (2022)",
+      "subgenre": "haunting",
+      "antagonists": [
+        "ghost"
+      ],
+      "setting": "small-town",
+      "blurb": "A family's encounter with the vengeful spirit of La Llorona, drawn from the Latin American legend.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Legend_of_La_Llorona"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Lie (2018)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "suburb",
+      "blurb": "A mother's lie about her daughter's absence spirals into a nightmare as the girl goes missing.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Lie_(2018_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Long Walk (2025)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "road",
+      "blurb": "Fifty boys compete in an annual televised walking contest in dystopian America, where failure after three warnings means death.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Long_Walk_(2025_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Love Witch (2016)",
+      "subgenre": "folk",
+      "antagonists": [
+        "witch"
+      ],
+      "setting": "city",
+      "blurb": "A modern-day witch uses spells to make men fall in love with her, with disastrous results.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Love_Witch"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Mothman Prophecies (2002)",
+      "subgenre": "cosmic",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "small-town",
+      "blurb": "A reporter researching the Mothman legend finds himself in Point Pleasant, West Virginia, where strange events proliferate.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Mothman_Prophecies_(film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Net (1995)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "city",
+      "blurb": "A systems analyst learns all records of her life have been deleted and must reclaim her identity.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Net_(1995_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The New Mutants (2020)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "human",
+        "demon"
+      ],
+      "setting": "institution",
+      "blurb": "Young mutants held in a secret facility fight to save themselves from their own powers and a demonic threat.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_New_Mutants_(film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Night Eats the World (2018)",
+      "subgenre": "zombie",
+      "antagonists": [
+        "zombie"
+      ],
+      "setting": "apartment",
+      "blurb": "A man barricades himself in a Paris apartment during a zombie apocalypse that suddenly overtakes the city.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Night_Eats_the_World"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Nun (2018)",
+      "subgenre": "possession",
+      "antagonists": [
+        "demon"
+      ],
+      "setting": "institution",
+      "blurb": "A priest and a nun in novitiate uncover an unholy secret in 1952 Romania and face the demon Valak.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Nun_(2018_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Nun II (2023)",
+      "subgenre": "possession",
+      "antagonists": [
+        "demon"
+      ],
+      "setting": "institution",
+      "blurb": "Sister Irene investigates deaths across Europe attributed to the demon Valak, who returns to haunt a French boarding school.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Nun_II"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Old Dark House (1932)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "house",
+      "blurb": "Five travelers seek shelter from a violent storm in the decaying country house of the eccentric Femm family.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Old_Dark_House"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Parenting (2025)",
+      "subgenre": "haunting",
+      "antagonists": [
+        "demon"
+      ],
+      "setting": "house",
+      "blurb": "Two boyfriends plan a weekend getaway to introduce their parents, only to find their rental is home to an ancient demon.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Parenting",
+        "https://www.themoviedb.org/movie/850920-the-parenting"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Phoenix Incident (2015)",
+      "subgenre": "found-footage",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "city",
+      "blurb": "A documentary-style found-footage account of the conspiracy behind the 1997 Phoenix lights mass UFO sighting.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Phoenix_Incident"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Phoenix Tapes '97 (2016)",
+      "subgenre": "found-footage",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "rural",
+      "blurb": "During the 1997 Phoenix Lights, four campers go missing and are never found.",
+      "sources": [
+        "https://www.rottentomatoes.com/m/the_phoenix_tapes_97"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Possession of Hannah Grace (2018)",
+      "subgenre": "possession",
+      "antagonists": [
+        "demon"
+      ],
+      "setting": "institution",
+      "blurb": "A former police officer working the night shift at a morgue encounters the demon that possessed a dead woman.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Possession_of_Hannah_Grace"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Purge: Election Year (2016)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "city",
+      "blurb": "A presidential candidate seeking to end the Purge and her bodyguard are trapped in Washington, D.C. during the event.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Purge:_Election_Year"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Rite (2011)",
+      "subgenre": "possession",
+      "antagonists": [
+        "demon"
+      ],
+      "setting": "institution",
+      "blurb": "A seminarian is sent to Rome to train as an exorcist and confronts a case of demonic possession.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Rite_(2011_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Ritual (2017)",
+      "subgenre": "folk",
+      "antagonists": [
+        "demon",
+        "creature"
+      ],
+      "setting": "woods",
+      "blurb": "Four friends hiking through a Swedish old-growth forest encounter an ancient evil presence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Ritual_(2017_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Stepford Wives (2004)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "human",
+        "object"
+      ],
+      "setting": "suburb",
+      "blurb": "A woman moves with her family to the suburb of Stepford, where the wives behave strangely.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Stepford_Wives_(2004_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Stone Tape (1972)",
+      "subgenre": "haunting",
+      "antagonists": [
+        "ghost"
+      ],
+      "setting": "institution",
+      "blurb": "Scientists in a renovated Victorian mansion investigate whether its stones record echoes of past events.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Stone_Tape"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Thing (2011)",
+      "subgenre": "creature",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "isolated",
+      "blurb": "Norwegian scientists at an Antarctic research station discover a parasitic alien buried in the ice.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Thing_(2011_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Tunnel (2011)",
+      "subgenre": "found-footage",
+      "antagonists": [
+        "creature",
+        "human"
+      ],
+      "setting": "isolated",
+      "blurb": "A journalist and her crew explore abandoned Sydney railway tunnels and find something horrifying lurking within.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Tunnel_(2011_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Unbinding (2023)",
+      "subgenre": "haunting",
+      "antagonists": [
+        "object",
+        "ghost"
+      ],
+      "setting": "woods",
+      "blurb": "Two hikers find a strange statue in the Catskills and become targets of paranormal phenomena investigated by occult researchers.",
+      "sources": [
+        "https://www.rottentomatoes.com/m/the_unbinding"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Vampire (1957)",
+      "subgenre": "vampire",
+      "antagonists": [
+        "vampire"
+      ],
+      "setting": "small-town",
+      "blurb": "A Mexican village is terrorized by Count Lavud, a vampire, as a doctor investigates the attacks.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/El_vampiro"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Watchers (2024)",
+      "subgenre": "creature",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "woods",
+      "blurb": "An artist lost in a vast Irish forest is trapped with three strangers stalked by mysterious creatures every night.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Watchers_(film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Wicker Man (2006)",
+      "subgenre": "folk",
+      "antagonists": [
+        "cult"
+      ],
+      "setting": "isolated",
+      "blurb": "A police officer searches a Pacific Northwest island for a missing girl and suspects the neo-pagans who live there.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Wicker_Man_(2006_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "The Wolfman (2010)",
+      "subgenre": "creature",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "rural",
+      "blurb": "An actor returns to his English homeland after his brother's murder, is bitten by a werewolf, and becomes one.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Wolfman_(film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "There's Something in the Barn (2023)",
+      "subgenre": "folk",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "rural",
+      "blurb": "An American family moving to Norway encounters murderous elves.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/There%27s_Something_in_the_Barn"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Thoroughbreds (2018)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "suburb",
+      "blurb": "Two high school friends scheme to kill one girl's stepfather through a contract with a drug dealer.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thoroughbreds_(2017_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Time Cut (2024)",
+      "subgenre": "slasher",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "small-town",
+      "blurb": "A teenager travels back to 2003 and tries to save her sister from a masked killer.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Time_Cut"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Together (2025)",
+      "subgenre": "body",
+      "antagonists": [
+        "unknown"
+      ],
+      "setting": "rural",
+      "blurb": "A couple moving to the countryside is afflicted with a supernatural curse that begins merging their bodies.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Together_(2025_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Totally Killer (2023)",
+      "subgenre": "slasher",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "small-town",
+      "blurb": "After her mother is murdered by the Sweet 16 Killer, a teen travels to 1987 to team up with her mother and catch him.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Totally_Killer"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Touch Me (2026)",
+      "subgenre": "body",
+      "antagonists": [
+        "creature",
+        "human"
+      ],
+      "setting": "isolated",
+      "blurb": "A homeless woman and her friend are lured to an alien ex-boyfriend's secluded compound, where his dark plan turns violent.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Touch_Me_(2025_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Tremors 2: Aftershocks (1996)",
+      "subgenre": "creature",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "isolated",
+      "blurb": "Earl Bassett is hired to deal with a subterranean graboid infestation at a Mexican oilfield.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tremors_2:_Aftershocks"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Tremors 3: Back to Perfection (2001)",
+      "subgenre": "creature",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "rural",
+      "blurb": "The graboids return to menace the residents of Perfection in this third installment of the Tremors series.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tremors_3:_Back_to_Perfection"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Tremors 4: The Legend Begins (2004)",
+      "subgenre": "creature",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "small-town",
+      "blurb": "A prequel set in the town that would become Perfection, where Hiram Gummer confronts the first graboids.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tremors_4:_The_Legend_Begins"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Tremors 5: Bloodlines (2015)",
+      "subgenre": "creature",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "isolated",
+      "blurb": "Burt Gummer travels to South Africa to deal with a new breed of graboid at an animal refuge.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tremors_5:_Bloodlines"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Tremors: Shrieker Island (2020)",
+      "subgenre": "creature",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "isolated",
+      "blurb": "Burt Gummer faces genetically modified graboids on a remote island.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tremors:_Shrieker_Island"
+      ],
+      "changed": true
+    },
+    {
+      "key": "UFO Abduction (1989)",
+      "subgenre": "found-footage",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "house",
+      "blurb": "A family is terrorized by extraterrestrials during a birthday celebration, captured on home video.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/UFO_Abduction_(film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Underwater (2020)",
+      "subgenre": "creature",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "water",
+      "blurb": "Workers at a deep-sea drilling facility encounter hostile creatures after an earthquake destroys the station.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Underwater_(film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Underworld: Awakening (2012)",
+      "subgenre": "vampire",
+      "antagonists": [
+        "vampire",
+        "human",
+        "creature"
+      ],
+      "setting": "city",
+      "blurb": "Selene escapes twelve years of cryogenic imprisonment to find vampires and lycans hunted to the brink of extinction by humans.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Underworld:_Awakening"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Unknown Dimension: The Story of Paranormal Activity (2021)",
+      "subgenre": "found-footage",
+      "antagonists": [
+        "unknown"
+      ],
+      "setting": "unknown",
+      "blurb": "A documentary about the making of the Paranormal Activity films with cast interviews and previously unseen footage.",
+      "sources": [
+        "https://www.rottentomatoes.com/m/unknown_dimension_the_story_of_paranormal_activity"
+      ],
+      "changed": true
+    },
+    {
+      "key": "V/H/S/85 (2023)",
+      "subgenre": "found-footage",
+      "antagonists": [
+        "unknown"
+      ],
+      "setting": "unknown",
+      "blurb": "An anthology of five found-footage horror shorts linked by a frame narrative, all presented as VHS tapes.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/V/H/S/85"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Vampires vs. the Bronx (2020)",
+      "subgenre": "vampire",
+      "antagonists": [
+        "vampire"
+      ],
+      "setting": "city",
+      "blurb": "A group of teenagers protect their Bronx neighborhood when a gathering of vampires invades.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vampires_vs._the_Bronx"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Vampyros Lesbos (1971)",
+      "subgenre": "vampire",
+      "antagonists": [
+        "vampire"
+      ],
+      "setting": "isolated",
+      "blurb": "An American lawyer travels to a Turkish island to settle an inheritance and recognizes a vampire from her dreams.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vampyros_Lesbos"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Wake Wood (2011)",
+      "subgenre": "folk",
+      "antagonists": [
+        "zombie"
+      ],
+      "setting": "rural",
+      "blurb": "A grieving couple moves to a rural Irish village where rituals can bring their dead daughter back for three days.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wake_Wood"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Werewolf by Night (2022)",
+      "subgenre": "creature",
+      "antagonists": [
+        "creature",
+        "human"
+      ],
+      "setting": "house",
+      "blurb": "A secret group of monster hunters compete for a powerful relic while facing a dangerous monster.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Werewolf_by_Night_(TV_special)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Werewolves (2024)",
+      "subgenre": "creature",
+      "antagonists": [
+        "creature"
+      ],
+      "setting": "city",
+      "blurb": "On a supermoon night, people turn into werewolves and authorities try to control the situation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Werewolves_(film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Woman of the Hour (2024)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "city",
+      "blurb": "A contestant on The Dating Game in 1978 agrees to a date with a man later revealed as a serial killer.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Woman_of_the_Hour"
+      ],
+      "changed": true
+    },
+    {
+      "key": "World War Z (2013)",
+      "subgenre": "zombie",
+      "antagonists": [
+        "zombie"
+      ],
+      "setting": "city",
+      "blurb": "A former UN investigator travels the world seeking a solution to a sudden zombie apocalypse.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/World_War_Z_(film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Wrong Turn (2021)",
+      "subgenre": "folk",
+      "antagonists": [
+        "cult"
+      ],
+      "setting": "woods",
+      "blurb": "A group hiking the Appalachian Trail encounters a hidden community with sinister traditions in the West Virginia woods.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wrong_Turn_(2021_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Wrong Turn 2: Dead End (2007)",
+      "subgenre": "slasher",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "woods",
+      "blurb": "Reality show contestants fight for survival against a family of deformed cannibals in the West Virginia woods.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wrong_Turn_2:_Dead_End"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Wrong Turn 3: Left for Dead (2009)",
+      "subgenre": "slasher",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "woods",
+      "blurb": "A convict transfer bus crashes in the woods, where the survivors encounter cannibalistic hillbillies.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wrong_Turn_3:_Left_for_Dead"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Wrong Turn 4: Bloody Beginnings (2011)",
+      "subgenre": "slasher",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "institution",
+      "blurb": "College students on a snowmobile trip take shelter in an abandoned sanatorium home to deformed cannibals.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wrong_Turn_4:_Bloody_Beginnings"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Wrong Turn 5: Bloodlines (2012)",
+      "subgenre": "slasher",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "woods",
+      "blurb": "College students heading to a Halloween festival in West Virginia encounter a clan of cannibals.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wrong_Turn_5:_Bloodlines"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Wrong Turn 6: Last Resort (2014)",
+      "subgenre": "slasher",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "isolated",
+      "blurb": "An inheritance sends Danny and his friends to a forgotten West Virginia resort watched over by cannibals.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wrong_Turn_6:_Last_Resort"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Y2K (2024)",
+      "subgenre": "psychological",
+      "antagonists": [
+        "object"
+      ],
+      "setting": "suburb",
+      "blurb": "High school students try to survive when the year 2000 problem makes all technology worldwide gain sentience.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Y2K_(2024_film)"
+      ],
+      "changed": true
+    },
+    {
+      "key": "You Might Be the Killer (2019)",
+      "subgenre": "slasher",
+      "antagonists": [
+        "human"
+      ],
+      "setting": "woods",
+      "blurb": "A camp counselor calls a friend after a masked killer strikes, fearing he may be the killer himself.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/You_Might_Be_the_Killer"
+      ],
+      "changed": true
+    },
+    {
+      "key": "Your Monster (2024)",
+      "subgenre": "creature",
+      "antagonists": [
+        "creature",
+        "human"
+      ],
+      "setting": "house",
+      "blurb": "A musical actress moves back into her childhood home and finds a monster living in her closet.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Your_Monster"
+      ],
+      "changed": true
+    }
+  ]
+}

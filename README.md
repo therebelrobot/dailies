@@ -40,12 +40,12 @@ Every day hides one horror film. Guess any film and each guess is scored by how 
 | Trait | Match |
 | --- | --- |
 | Subgenre | exact · 🟨 a neighbour in the taxonomy |
-| Threat (antagonist) | exact · 🟨 a neighbour |
+| Threat (antagonists) | exact list match · 🟨 any shared or neighbouring threat |
 | Setting | exact · 🟨 a neighbour |
 | Locations | exact (identical country lists) · 🟨 any shared country |
 | Decade | exact · 🟨 one decade away |
 
-Weighted score: Subgenre 30, Threat 25, Setting 20, Locations 15, Decade 10. An exact hit is 100%; otherwise capped at 99. Guessing a *related* value — a slasher film when the answer is a giallo, a house when the answer is a cabin — lights the chip 🟨 rather than ⬛, so the game scores your sense of the genre rather than just right/wrong. Data: **838 films** in the generated `src/data/horrorGenres.ts` — 501 hand-curated plus 337 derived from the submitted film list. Curated films carry a hand-assigned subgenre, threat and setting; derived films use best-effort values from Wikipedia and Wikidata and are marked `derived: true`. All films link to Wikipedia and IMDb, so the game doubles as a genre primer.
+Weighted score: Subgenre 30, Threat 25, Setting 20, Locations 15, Decade 10. An exact hit is 100%; otherwise capped at 99. Guessing a *related* value — a slasher film when the answer is a giallo, a house when the answer is a cabin — lights the chip 🟨 rather than ⬛, so the game scores your sense of the genre rather than just right/wrong. Data: **838 films** in the generated `src/data/horrorGenres.ts` — 501 hand-curated plus 337 derived from the submitted film list. Curated films carry a hand-assigned subgenre, threats and setting; derived films use reviewed values from Wikipedia and Wikidata and are marked `derived: true`. A film can carry several threats — *I Am Legend* is both zombie and vampire, *Cult of Chucky* is human plus a possessed object — and the Threat chip matches lists, not single values. All films link to Wikipedia and IMDb, so the game doubles as a genre primer.
 
 **Locations** are the countries where the film was shot (Wikidata `P915` → `P17`), shown as a comma-separated list. Wikidata has no filming-country data for roughly half the pool; those show `Unknown` and score black.
 
@@ -197,4 +197,4 @@ The playable pool is deliberately curated — Wikidata's subgenre tagging is too
 ### What v1 leaves open
 
 - [dailies#7](https://github.com/therebelrobot/dailies/issues/7) — 441 of 838 films have no Wikidata filming country, so their Locations chip reads `Unknown`.
-- [dailies#8](https://github.com/therebelrobot/dailies/issues/8) — 337 submitted-film rows have heuristic taxonomy; 179 of them have no setting signal.
+- Resolved: [dailies#8](https://github.com/therebelrobot/dailies/issues/8) — all 337 submitted-film rows now have reviewed, sourced taxonomy; 11 documentaries/anthologies with no coherent setting stay playable in practice but are excluded from daily answers.
