@@ -47,7 +47,7 @@ Every day hides one horror film. Guess any film and each guess is scored by how 
 
 Weighted score: Subgenre 30, Threat 25, Setting 20, Locations 15, Decade 10. An exact hit is 100%; otherwise capped at 99. Guessing a *related* value — a slasher film when the answer is a giallo, a house when the answer is a cabin — lights the chip 🟨 rather than ⬛, so the game scores your sense of the genre rather than just right/wrong. Data: **838 films** in the generated `src/data/horrorGenres.ts` — 501 hand-curated plus 337 derived from the submitted film list. Curated films carry a hand-assigned subgenre, threats and setting; derived films use reviewed values from Wikipedia and Wikidata and are marked `derived: true`. A film can carry several threats — *I Am Legend* is both zombie and vampire, *Cult of Chucky* is human plus a possessed object — and the Threat chip matches lists, not single values. All films link to Wikipedia and IMDb, so the game doubles as a genre primer.
 
-**Locations** are the countries where the film was shot (Wikidata `P915` → `P17`), shown as a comma-separated list. Wikidata has no filming-country data for roughly half the pool; those show `Unknown` and score black.
+**Locations** are the countries where the film was shot, shown as a comma-separated list. Wikidata (`P915` → `P17`) covers 397 films; a further 318 were researched from film pages with a source URL on each row, for **715/838 (85%)**. The remaining 123 show `Unknown` and score black; see [dailies#11](https://github.com/therebelrobot/dailies/issues/11).
 
 ### How the pool is chosen
 
@@ -190,11 +190,13 @@ Cinephobia's canon is built **offline** and shipped as a static file, so the sit
 - `scripts/build-horror-data.mts` queries [Wikidata](https://www.wikidata.org) (CC0, no key) for every film tagged with *horror film* or any of its **subgenres** (plus a whitelist of horror genres that aren't subclasses — zombie film, slasher, monster, vampire, ghost, comedy horror, giallo, found footage, cannibal, splatter, body, folk) that also has an English Wikipedia article — title, year, director, country, and IMDb/Wikipedia links — and writes `public/horror-films.json`.
 - `scripts/build-horror-data.mts` also pulls filming countries (`P915` → `P17`) from Wikidata into the canon.
 - `scripts/build-horror-taxonomy.mts` merges the hand-curated `scripts/horror-taxonomy.json` + `horror-taxonomy-extra.json` (subgenre, threat, setting, blurb) with that canon, deriving filming locations and decade from sourced data, then appends derived rows for the submitted film list via `scripts/submitted-films.mts`. It emits `src/data/horrorGenres.ts` (keyed by `Title (Year)` so remakes coexist). Unmatched curated rows are reported, never dropped silently.
-- `npm run data` runs both. Wikidata is queried in small bites (5-year bands for the spine, 300-film `VALUES` batches for enrichment) because a single fat query times out.
+- `location-overrides.json` adds filming countries researched from film pages; `taxonomy-overrides.json` holds the reviewed values for derived rows. Both are merged by `scripts/build-horror-taxonomy.mts`, which records the source URLs on each generated row. `location-research.md` and `taxonomy-review.md` document the passes and their caveats.
+- `npm run data` runs both generators. Wikidata is queried in small bites (5-year bands for the spine, 300-film `VALUES` batches for enrichment) because a single fat query times out. `node scripts/verify-locations.mts` and `node scripts/verify-taxonomy.mts` check the two data fixes without re-querying.
 
 The playable pool is deliberately curated — Wikidata's subgenre tagging is too uneven to score on directly — while the full canon is the seed for future games and a browsable lexicon.
 
 ### What v1 leaves open
 
-- [dailies#7](https://github.com/therebelrobot/dailies/issues/7) — 441 of 838 films have no Wikidata filming country, so their Locations chip reads `Unknown`.
+- Resolved: [dailies#7](https://github.com/therebelrobot/dailies/issues/7) — 715/838 films now have a filming country, 318 of them sourced from film pages.
 - Resolved: [dailies#8](https://github.com/therebelrobot/dailies/issues/8) — all 337 submitted-film rows now have reviewed, sourced taxonomy; 11 documentaries/anthologies with no coherent setting stay playable in practice but are excluded from daily answers.
+- Open: [dailies#11](https://github.com/therebelrobot/dailies/issues/11) — 123 films still show `Unknown` on the Locations chip; labelled `left-undone`.

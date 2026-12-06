@@ -178,6 +178,8 @@ export interface DerivedRow {
   wikidataId: string; blurb: string; derived: true;
   /** Source URL for the reviewed taxonomy (dailies#8). */
   taxonomySource?: string;
+  /** Source URLs for researched filming countries (dailies#7). */
+  locationSources?: string[];
 }
 
 /** Build rows for submitted films not represented by `takenKeys` / `takenImdb`. */
@@ -225,7 +227,9 @@ export function renderDerivedRow(r: DerivedRow): string {
     `key: ${JSON.stringify(r.key)}`, `title: ${JSON.stringify(r.title)}`, `year: ${r.year}`,
     `decade: ${r.decade}`, `subgenre: ${JSON.stringify(r.subgenre)}`,
     `antagonists: ${JSON.stringify(r.antagonists)}`, `setting: ${JSON.stringify(r.setting)}`,
-    `locations: ${JSON.stringify(r.locations)}`, `directors: ${JSON.stringify(r.directors)}`,
+    `locations: ${JSON.stringify(r.locations)}`,
+    ...(r.locationSources?.length ? [`locationSources: ${JSON.stringify(r.locationSources)}`] : []),
+    `directors: ${JSON.stringify(r.directors)}`,
     `countries: ${JSON.stringify(r.countries)}`, `imdb: ${JSON.stringify(r.imdb)}`,
     r.wiki ? `wiki: ${JSON.stringify(r.wiki)}` : null,
     `wikidataId: ${JSON.stringify(r.wikidataId)}`, `blurb: ${JSON.stringify(r.blurb)}`,
