@@ -68,6 +68,26 @@ for (const file of CURATED_FILES) {
 }
 const canon = (JSON.parse(await readFile(CANON, "utf8")) as { films: CanonFilm[] }).films;
 
+/** Sourced filming countries researched from film pages (see dailies#7). */
+interface LocationOverride {
+  key: string;
+  locations: string[];
+  sources: string[];
+  evidence?: string;
+}
+let locationByKey = new Map<string, LocationOverride>();
+try {
+  const data = JSON.parse(await readFile(resolve(ROOT, "location-overrides.json"), "utf8")) as { entries: LocationOverride[] };
+  locationByKey = new Map(data.entries.map((e) => [e.key, e]));
+  console.log(`Sourced location overrides: ${data.entries.length}`);
+} catch {
+  console.log("  (no location-overrides.json — using canon filming countries only)");
+}
+function locationFor(key: string, fallback: string[]): { locations: string[]; sources: string[] } {
+  const o = locationByKey.get(key);
+  return o?.locations.length ? { locations: [...new Set(o.locations)].sort(), sources: o.sources } : { locations: fallback, sources: [] };
+}
+
 /** Human-reviewed taxonomy for derived submitted-film rows (see dailies#8). */
 interface TaxonomyOverride {
   key: string;
@@ -166,6 +186,15 @@ unknownSettings = derived.filter((r) => r.setting === "unknown").length;
 console.log(`Reviewed derived rows: ${reviewed}/${derived.length} (${changed} changed, ${unknownSettings} unknown settings remain)`);
 if (unreviewed.length) console.log(`Unreviewed derived rows (${unreviewed.length}):\n  ${unreviewed.slice(0, 20).join("\n  ")}`);
 
+let derivedWithSourcedLocations = 0;
+for (const r of derived) {
+  const loc = locationFor(r.key, r.locations);
+  r.locations = loc.locations;
+  r.locationSources = loc.sources;
+  if (loc.sources.length) derivedWithSourcedLocations++;
+}
+console.log(`Derived rows with sourced filming countries: ${derivedWithSourcedLocations}/${derived.length}`);
+
 // ---- emit ----
 const uniq = (xs: string[]) => [...new Set(xs)].sort();
 const subgenres = uniq(matched.map((m) => m.row.subgenre));
@@ -180,15 +209,18 @@ const rows = matched
   .sort((a, b) => a.film.year - b.film.year || a.film.title.localeCompare(b.film.title))
   .map((m) => {
     const f = m.film;
+    const key = `${m.row.title} (${m.row.year})`;
+    const loc = locationFor(key, f.locations ?? []);
     const fields = [
-      `key: ${JSON.stringify(`${m.row.title} (${m.row.year})`)}`,
+      `key: ${JSON.stringify(key)}`,
       `title: ${JSON.stringify(m.row.title)}`,
       `year: ${m.row.year}`,
       `decade: ${Math.floor(m.row.year / 10) * 10}`,
       `subgenre: ${JSON.stringify(m.row.subgenre)}`,
       `antagonists: ${JSON.stringify([...new Set(Array.isArray(m.row.antagonist) ? m.row.antagonist : [m.row.antagonist])].sort())}`,
       `setting: ${JSON.stringify(m.row.setting)}`,
-      `locations: ${JSON.stringify(f.locations ?? [])}`,
+      `locations: ${JSON.stringify(loc.locations)}`,
+      loc.sources.length ? `locationSources: ${JSON.stringify(loc.sources)}` : null,
       `directors: ${JSON.stringify(f.directors)}`,
       `countries: ${JSON.stringify(f.countries)}`,
       f.imdb ? `imdb: ${JSON.stringify(f.imdb)}` : null,
@@ -225,8 +257,10 @@ export interface HorrorFilm {
   /** Every threat that applies to the film, sorted; one is common, several possible. */
   antagonists: Antagonist[];
   setting: Setting;
-  /** Countries where the film was shot, from Wikidata P915 -> P17. */
+  /** Countries where the film was shot, from Wikidata P915 -> P17 or researched film pages. */
   locations: string[];
+  /** Source URLs for researched filming countries (dailies#7). */
+  locationSources?: string[];
   /** True for rows derived from the submitted-film list rather than hand-curated. */
   derived?: boolean;
   /** Source URL for the reviewed taxonomy (dailies#8). */
