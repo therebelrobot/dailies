@@ -1,4 +1,5 @@
 import { ENTITIES, ERA_META, memoryAlphaUrl, type TrekEntity } from "../data/exobiology";
+import { APPEARANCES } from "../data/exobiology-appearances";
 import { pickFor, dayIndex, puzzleNumber } from "../engine/daily";
 import { loadState, saveState, type DayState } from "../engine/state";
 import { loadStats, recordResult } from "../engine/stats";
@@ -12,6 +13,15 @@ const MAX_GUESSES = 10;
 const game = GAMES.find((g) => g.id === "exobiology")!;
 
 const validEntity = (name: string) => ENTITIES.some((e) => e.name === name);
+
+/**
+ * Guests with two or fewer Memory Alpha appearances stay in the autocomplete
+ * (they are fair guesses), but are never the daily specimen or a practice deal.
+ * The full ENTITIES list remains the guessing vocabulary.
+ */
+export function dailyPool(): TrekEntity[] {
+  return ENTITIES.filter((e) => (APPEARANCES[e.name] ?? 0) > 2);
+}
 
 export interface ScanResult {
   species: boolean;
@@ -97,14 +107,14 @@ function shareText(state: DayState, target: TrekEntity): string {
 
 /** A random specimen, avoiding the given entities where possible. */
 function randomTarget(exclude: TrekEntity[]): TrekEntity {
-  const pool = ENTITIES.filter((e) => !exclude.includes(e));
-  const list = pool.length ? pool : ENTITIES;
+  const pool = dailyPool().filter((e) => !exclude.includes(e));
+  const list = pool.length ? pool : dailyPool();
   return list[Math.floor(Math.random() * list.length)];
 }
 
 export function renderExobiology(root: HTMLElement) {
   const day = dayIndex();
-  const dailyTarget = pickFor(ENTITIES, day, "exobiology");
+  const dailyTarget = pickFor(dailyPool(), day, "exobiology");
   const stats = loadStats(game.id);
 
   let mode: "daily" | "practice" = "daily";

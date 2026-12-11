@@ -7,6 +7,7 @@
     "dev": "vite",
     "data": "node scripts/build-horror-data.mts && node scripts/build-horror-taxonomy.mts",
     "test:submissions": "node --test scripts/submission-digest.test.mts",
+    "test:exobiology": "node --import ./scripts/register-ts.mts --test scripts/exobiology-daily-pool.test.mts",
     "build": "tsc && vite build",
     "preview": "vite preview",
     "deploy": "npm run build && wrangler pages deploy dist",

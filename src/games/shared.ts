@@ -144,6 +144,7 @@ export function renderHelpModal(gameId: string): HTMLElement {
       ${SWATCHES}
       <p>Score is the weighted overlap; <b>100%</b> is the specimen itself. Guessing <b>Worf</b> against <b>Spock</b> pulls you close — two Starfleet officers a quadrant apart. Guessing <b>Quark</b> against Spock sends you nowhere.</p>
       <p><b>Practice:</b> the 🎲 tab deals a random specimen. Unlimited rounds — it never touches your streak or the almanac.</p>
+      <p>Answers are drawn from characters with <b>more than two appearances</b>. One- and two-episode guests are still in the roster and fair game to guess — you just won't have to recall one to win.</p>
       <div class="help-box">📖 <b>Study as you play.</b> Every guess and every hint links to Memory Alpha — click a name to read the source behind the stamp.</div>`;
   } else {
     body.innerHTML = `
